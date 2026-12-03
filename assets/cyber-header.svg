@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 120" width="100%" height="120" fill="none">
+  <defs>
+    <linearGradient id="bg-fade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D1117" stop-opacity="0" />
+      <stop offset="20%" stop-color="#0F172A" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#111827" stop-opacity="0.9" />
+      <stop offset="80%" stop-color="#0F172A" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="cyber-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.1" />
+      <stop offset="30%" stop-color="#6366F1" />
+      <stop offset="50%" stop-color="#06B6D4" />
+      <stop offset="70%" stop-color="#2DD4BF" />
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0.1" />
+    </linearGradient>
+
+    <linearGradient id="core-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366F1" />
+      <stop offset="50%" stop-color="#06B6D4" />
+      <stop offset="100%" stop-color="#2DD4BF" />
+    </linearGradient>
+
+    <filter id="neon-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <path id="trace-left-top" d="M 40 30 H 190 L 220 55 H 360" />
+    <path id="trace-left-bot" d="M 70 90 H 210 L 240 65 H 360" />
+    <path id="trace-right-top" d="M 840 30 H 690 L 660 55 H 520" />
+    <path id="trace-right-bot" d="M 810 90 H 670 L 640 65 H 520" />
+  </defs>
+
+  <rect x="0" y="6" width="880" height="108" rx="16" fill="url(#bg-fade)" />
+
+  <g fill="#334155" opacity="0.45">
+    <circle cx="110" cy="20" r="1.2" /><circle cx="150" cy="20" r="1.2" /><circle cx="190" cy="20" r="1.2" />
+    <circle cx="110" cy="100" r="1.2" /><circle cx="150" cy="100" r="1.2" /><circle cx="190" cy="100" r="1.2" />
+    <circle cx="690" cy="20" r="1.2" /><circle cx="730" cy="20" r="1.2" /><circle cx="770" cy="20" r="1.2" />
+    <circle cx="690" cy="100" r="1.2" /><circle cx="730" cy="100" r="1.2" /><circle cx="770" cy="100" r="1.2" />
+  </g>
+
+  <g stroke="#1E293B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <use href="#trace-left-top" />
+    <use href="#trace-left-bot" />
+    <use href="#trace-right-top" />
+    <use href="#trace-right-bot" />
+    <path d="M 20 60 H 355" />
+    <path d="M 525 60 H 860" />
+  </g>
+
+  <g stroke="url(#cyber-grad)" stroke-width="1.5" stroke-linecap="round" opacity="0.75">
+    <use href="#trace-left-top" />
+    <use href="#trace-left-bot" />
+    <use href="#trace-right-top" />
+    <use href="#trace-right-bot" />
+  </g>
+
+  <g fill="#0F172A" stroke-width="2">
+    <circle cx="40" cy="30" r="4" stroke="#6366F1" />
+    <circle cx="70" cy="90" r="4" stroke="#6366F1" />
+    <circle cx="840" cy="30" r="4" stroke="#2DD4BF" />
+    <circle cx="810" cy="90" r="4" stroke="#2DD4BF" />
+  </g>
+
+  <circle r="3.2" fill="#38BDF8" filter="url(#neon-glow)">
+    <animateMotion dur="2.6s" repeatCount="indefinite">
+      <mpath href="#trace-left-top" />
+    </animateMotion>
+  </circle>
+  <circle r="3.2" fill="#818CF8" filter="url(#neon-glow)">
+    <animateMotion dur="3.1s" begin="0.8s" repeatCount="indefinite">
+      <mpath href="#trace-left-bot" />
+    </animateMotion>
+  </circle>
+  <circle r="3.2" fill="#2DD4BF" filter="url(#neon-glow)">
+    <animateMotion dur="2.6s" begin="0.4s" repeatCount="indefinite">
+      <mpath href="#trace-right-top" />
+    </animateMotion>
+  </circle>
+  <circle r="3.2" fill="#06B6D4" filter="url(#neon-glow)">
+    <animateMotion dur="3.1s" begin="1.2s" repeatCount="indefinite">
+      <mpath href="#trace-right-bot" />
+    </animateMotion>
+  </circle>
+
+  <g fill="url(#core-grad)" opacity="0.85">
+    <rect x="372" y="52" width="3" height="16" rx="1.5">
+      <animate attributeName="height" values="8;24;10;20;8" dur="1.8s" repeatCount="indefinite" />
+      <animate attributeName="y" values="56;48;55;50;56" dur="1.8s" repeatCount="indefinite" />
+    </rect>
+    <rect x="380" y="46" width="3" height="28" rx="1.5">
+      <animate attributeName="height" values="28;10;26;14;28" dur="1.5s" repeatCount="indefinite" />
+      <animate attributeName="y" values="46;55;47;53;46" dur="1.5s" repeatCount="indefinite" />
+    </rect>
+    <rect x="388" y="50" width="3" height="20" rx="1.5">
+      <animate attributeName="height" values="12;26;8;22;12" dur="2.0s" repeatCount="indefinite" />
+      <animate attributeName="y" values="54;47;56;49;54" dur="2.0s" repeatCount="indefinite" />
+    </rect>
+
+    <rect x="489" y="50" width="3" height="20" rx="1.5">
+      <animate attributeName="height" values="12;26;8;22;12" dur="2.0s" repeatCount="indefinite" />
+      <animate attributeName="y" values="54;47;56;49;54" dur="2.0s" repeatCount="indefinite" />
+    </rect>
+    <rect x="497" y="46" width="3" height="28" rx="1.5">
+      <animate attributeName="height" values="28;10;26;14;28" dur="1.5s" repeatCount="indefinite" />
+      <animate attributeName="y" values="46;55;47;53;46" dur="1.5s" repeatCount="indefinite" />
+    </rect>
+    <rect x="505" y="52" width="3" height="16" rx="1.5">
+      <animate attributeName="height" values="8;24;10;20;8" dur="1.8s" repeatCount="indefinite" />
+      <animate attributeName="y" values="56;48;55;50;56" dur="1.8s" repeatCount="indefinite" />
+    </rect>
+  </g>
+
+  <g transform="translate(440, 60)">
+    <circle r="34" stroke="#6366F1" stroke-width="1.5" stroke-dasharray="8 6" opacity="0.7">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="14s" repeatCount="indefinite" />
+    </circle>
+    <circle r="26" stroke="#06B6D4" stroke-width="1.8" stroke-dasharray="14 10 4 10" opacity="0.9">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="9s" repeatCount="indefinite" />
+    </circle>
+    <polygon points="0,-16 16,0 0,16 -16,0" fill="#0F172A" stroke="url(#core-grad)" stroke-width="2" filter="url(#neon-glow)" />
+    <circle r="5" fill="#2DD4BF" filter="url(#neon-glow)">
+      <animate attributeName="r" values="4;6.5;4" dur="2.2s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.7;1;0.7" dur="2.2s" repeatCount="indefinite" />
+    </circle>
+  </g>
+</svg>
