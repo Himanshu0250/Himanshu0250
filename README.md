@@ -46,9 +46,6 @@
     <td align="center" width="420">
       <img src="https://img.shields.io/badge/Learning-Web%20Development-00C6FF?style=for-the-badge&labelColor=0D1117" alt="Web Development" />
     </td>
-    <td align="center" width="420">
-      <img src="https://img.shields.io/badge/Preparing-GATE-8A2BE2?style=for-the-badge&labelColor=0D1117" alt="GATE" />
-    </td>
   </tr>
 </table>
 
