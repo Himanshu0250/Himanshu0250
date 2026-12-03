@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 120" width="100%" height="120" fill="none">
+  <defs>
+    <linearGradient id="wave-1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#312E81" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0.7" />
+    </linearGradient>
+
+    <linearGradient id="wave-2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.5" />
+      <stop offset="50%" stop-color="#2DD4BF" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.5" />
+    </linearGradient>
+
+    <filter id="particle-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <path d="M -880 65 Q -660 20 -440 65 T 0 65 T 440 65 T 880 65 V 120 H -880 Z" fill="url(#wave-1)">
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="880 0" dur="10s" repeatCount="indefinite" />
+  </path>
+
+  <path d="M -880 78 Q -660 110 -440 78 T 0 78 T 440 78 T 880 78 V 120 H -880 Z" fill="url(#wave-2)">
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="880 0" dur="7s" repeatCount="indefinite" />
+  </path>
+
+  <g filter="url(#particle-glow)">
+    <circle cx="160" r="2.2" fill="#38BDF8">
+      <animate attributeName="cy" values="110;30" dur="4s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;0.9;0" dur="4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="340" r="2.5" fill="#818CF8">
+      <animate attributeName="cy" values="115;25" dur="5s" begin="1s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;0.85;0" dur="5s" begin="1s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="530" r="2.2" fill="#2DD4BF">
+      <animate attributeName="cy" values="110;35" dur="4.5s" begin="0.5s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;0.9;0" dur="4.5s" begin="0.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="720" r="2.5" fill="#06B6D4">
+      <animate attributeName="cy" values="115;28" dur="3.8s" begin="1.8s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;0.9;0" dur="3.8s" begin="1.8s" repeatCount="indefinite" />
+    </circle>
+  </g>
+</svg>
