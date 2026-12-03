@@ -1,10 +1,15 @@
 <!-- ========== BANNER ========== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=6,11,20&height=220&section=header&text=Himanshu%20Gangwar&fontSize=50&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=B.Tech%20%7C%20DSA%20%7C%20Developer&descAlignY=60&descSize=18" alt="Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=6,11,20&height=230&section=header&text=Himanshu%20Gangwar&fontSize=50&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=B.Tech%20%7C%20DSA%20%7C%20Developer&descAlignY=60&descSize=18" alt="Banner" />
 </p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B,+I'm+Himanshu+Gangwar;B.Tech+Student;Learning+DSA+%26+Building+Projects" alt="Typing animation" />
+</p>
+
+<!-- ========== CODE-STYLE TERMINAL (types by itself) ========== -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=800&color=3FB950&background=0D1117&center=true&vCenter=true&multiline=true&repeat=false&width=520&height=190&lines=const+developer+=+%7B;%C2%A0%C2%A0name:+%22Himanshu+Gangwar%22,;%C2%A0%C2%A0role:+%22B.Tech+Student%22,;%C2%A0%C2%A0focus:+%5B%22DSA%22,+%22ML%22,+%22Web+Dev%22%5D,;%C2%A0%C2%A0goal:+%22Crack+GATE%22;%7D%3B" alt="Code card" />
 </p>
 
 <p align="center">
@@ -18,7 +23,7 @@
   <a href="https://github.com/Himanshu0250"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3" width="100%" />
 
 ## 🚀 What I'm Doing
 
@@ -33,7 +38,7 @@
   </tr>
 </table>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3" width="100%" />
 
 ## 💻 Tech Stack
 
@@ -68,7 +73,7 @@
   </tr>
 </table>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3" width="100%" />
 
 ## 🧩 Coding Profiles
 
@@ -78,7 +83,13 @@
   <a href="https://codeforces.com/profile/YOUR-CF-ID"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" /></a>
 </p>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3" width="100%" />
+
+## 📈 Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Himanshu0250&theme=tokyo-night&hide_border=true&area=true&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff" width="100%" />
+</p>
 
 ## 📊 Top Languages
 
