@@ -1,6 +1,4 @@
 
-
-<!-- ========== DEVELOPER DASHBOARD: TERMINAL + BIO ========== -->
 <table align="center">
   <tr>
     <td align="center" valign="middle" width="540">
