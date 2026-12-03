@@ -1,3 +1,9 @@
+<!-- ========== BANNER ========== -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:58a6ff&height=200&section=header&text=Himanshu%20Gangwar&fontSize=48&fontColor=ffffff&fontAlignY=38&animation=fadeIn" alt="Banner" />
+</p>
+
+<!-- ========== ABOUT ME ========== -->
 <h1 align="center">About Me</h1>
 
 <p align="center">
@@ -5,44 +11,74 @@
 </p>
 
 <p align="center">
-  I build projects in C++, Python and JavaScript, and exploring Web Development.<br>
+  I build projects in C++, Python and JavaScript, and I'm exploring Web Development.<br>
   Always learning, always building. 🚀
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/himanshu-gangwar-04b293388/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:himanshugangwar5752@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://github.com/USERNAME"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
 ---
 
-## 🌐 Socials:
+## 🚀 What I'm Doing
 
-<a href="https://www.linkedin.com/in/himanshu-gangwar-04b293388/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3B5fGt4%2FmsRwyHN9vGjatFvA%3D%3D)"><img src="https://skillicons.dev/icons?i=linkedin" /></a>
-<a href="mailto:himanshugangwar5752@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" /></a>
-
-## 💻 Tech Stack:
-
-### 👨‍💻 Languages
-<img src="https://skillicons.dev/icons?i=cpp,c,css,dart,js,py,ts&perline=7" /><br>
-<code>C++</code> · <code>C</code> · <code>CSS</code> · <code>Dart</code> · <code>JavaScript</code> · <code>Python</code> · <code>TypeScript</code>
-
-### 📦 Frameworks & Libraries
-<img src="https://skillicons.dev/icons?i=flutter,react,nodejs,firebase,fastapi,tailwind&perline=6" /><br>
-<code>Flutter</code> · <code>React</code> · <code>Node.js</code> · <code>Firebase</code> · <code>FastAPI</code> · <code>TailwindCSS</code>
-
-### 🗄️ Databases & Infrastructure
-<img src="https://skillicons.dev/icons?i=postgres,docker,gcp,mysql,sqlite,vercel&perline=6" /><br>
-<code>PostgreSQL</code> · <code>Docker</code> · <code>Google Cloud</code> · <code>MySQL</code> · <code>SQLite</code> · <code>Vercel</code>
-
-### 🧠 ML & Data
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" /><br>
-<code>NumPy</code> · <code>Pandas</code> · <code>scikit-learn</code>
-
-### 🔧 Dev Tools
-<img src="https://skillicons.dev/icons?i=git,github,postman,linux,vscode,gradle,cmake,figma&perline=8" /><br>
-<code>Git</code> · <code>GitHub</code> · <code>Postman</code> · <code>Linux</code> · <code>VS Code</code> · <code>Gradle</code> · <code>CMake</code> · <code>Figma</code>
+- 🔭 Practicing **Data Structures & Algorithms** (graphs, trees, AVL, B-trees)
+- 🌱 Learning **Machine Learning** and **Web Development**
+- 💻 Building projects in **C++, Python and JavaScript**
+- 🎯 Preparing for **GATE**
 
 ---
 
-### 📊 Top Languages
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=github_dark" />
+## 💻 Tech Stack
 
-<img src="https://komarev.com/ghpvc/?username=USERNAME&label=Profile+views&color=0e75b6&style=flat" />
+<h3 align="center">👨‍💻 Languages</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,c,css,js,py,ts&perline=6" /><br>
+  <code>C++</code> · <code>C</code> · <code>CSS</code> · <code>JavaScript</code> · <code>Python</code> · <code>TypeScript</code>
+</p>
+
+<h3 align="center">📦 Frameworks & Libraries</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nodejs,tailwind&perline=3" /><br>
+  <code>React</code> · <code>Node.js</code> · <code>TailwindCSS</code>
+</p>
+
+<h3 align="center">🗄️ Databases & Infrastructure</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=docker,gcp,mysql,vercel&perline=4" /><br>
+  <code>Docker</code> · <code>Google Cloud</code> · <code>MySQL</code> · <code>Vercel</code>
+</p>
+
+<h3 align="center">🧠 ML & Data</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" /><br>
+  <code>NumPy</code> · <code>Pandas</code> · <code>scikit-learn</code>
+</p>
+
+<h3 align="center">🔧 Dev Tools</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma&perline=4" /><br>
+  <code>Git</code> · <code>GitHub</code> · <code>VS Code</code> · <code>Figma</code>
+</p>
+
+---
+
+## 📊 Top Languages
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=github_dark&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=USERNAME&label=Profile+views&color=0e75b6&style=flat" />
+</p>
+
+<!-- ========== FOOTER ========== -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,100:0d1117&height=120&section=footer" alt="Footer" />
+</p>
