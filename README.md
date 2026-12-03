@@ -1,7 +1,7 @@
 <h1 align="center">About Me</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B,+I'm+HIMANSHU GANGWAR;B.Tech+Student;Learning+DSA+%26+Building+Projects" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B,+I'm+HIMANSHU +GANGWAR;B.Tech+Student;Learning+DSA+%26+Building+Projects" alt="Typing animation" />
 </p>
 
 <p align="center">Write 1-2 lines about yourself here.</p>
