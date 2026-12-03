@@ -13,7 +13,7 @@
 
 ## 🌐 Socials:
 
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://skillicons.dev/icons?i=linkedin" /></a>
+<a href="https://www.linkedin.com/in/himanshu-gangwar-04b293388/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3B5fGt4%2FmsRwyHN9vGjatFvA%3D%3D)"><img src="https://skillicons.dev/icons?i=linkedin" /></a>
 <a href="mailto:himanshugangwar5752@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" /></a>
 
 ## 💻 Tech Stack:
