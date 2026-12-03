@@ -1,12 +1,4 @@
-<!-- ========== ANIMATED WAVING BANNER ========== -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,45:00c6ff,100:8a2be2&height=260&section=header&text=Himanshu%20Gangwar&fontSize=50&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=B.Tech%20%7C%20DSA%20%7C%20Developer&descAlignY=58&descSize=19" width="100%" alt="Banner" />
-</p>
 
-<!-- ========== TYPING INTRO ========== -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=2800&pause=900&color=00C6FF&center=true&vCenter=true&width=720&lines=Hi+%F0%9F%91%8B,+I'm+Himanshu+Gangwar;B.Tech+Student;Learning+DSA+%26+Building+Projects" alt="Typing animation" />
-</p>
 
 <!-- ========== DEVELOPER DASHBOARD: TERMINAL + BIO ========== -->
 <table align="center">
