@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 442" width="100%" height="442" fill="none">
+  <defs>
+    <linearGradient id="card-border-indigo" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#06B6D4" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0.2" />
+    </linearGradient>
+
+    <linearGradient id="card-border-cyan" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#2DD4BF" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.2" />
+    </linearGradient>
+
+    <linearGradient id="card-border-wide" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#06B6D4" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0.7" />
+    </linearGradient>
+
+    <linearGradient id="pill-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+
+    <filter id="led-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- ==================== CARD 1: LANGUAGES ==================== -->
+  <g>
+    <rect x="10" y="10" width="420" height="148" rx="14" fill="#0B111E" stroke="url(#card-border-cyan)" stroke-width="1.3" />
+    <path d="M 35 32 L 29 37 L 35 42 M 45 32 L 51 37 L 45 42 M 42 30 L 38 44" stroke="#06B6D4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="60" y="41" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="0.4">Languages</text>
+    <circle cx="408" cy="36" r="4" fill="#06B6D4" filter="url(#led-glow)">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" repeatCount="indefinite" />
+    </circle>
+    <line x1="28" y1="53" x2="412" y2="53" stroke="#1E293B" stroke-width="1" />
+
+    <rect x="30" y="66" width="118" height="32" rx="8" fill="url(#pill-bg)" stroke="#1E293B" stroke-width="1" />
+    <circle cx="45" cy="82" r="3.5" fill="#38BDF8" />
+    <text x="57" y="86" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">C++</text>
+
+    <rect x="161" y="66" width="118" height="32" rx="8" fill="url(#pill-bg)" stroke="#1E293B" stroke-width="1" />
+    <circle cx="176" cy="82" r="3.5" fill="#818CF8" />
+    <text x="188" y="86" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">C</text>
+
+    <rect x="292" y="66" width="118" height="32" rx="8" fill="url(#pill-bg)" stroke="#1E293B" stroke-width="1" />
+    <circle cx="307" cy="82" r="3.5" fill="#06B6D4" />
+    <text x="319" y="86" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">CSS</text>
+
+    <rect x="30" y="108" width="118" height="32" rx="8" fill="url(#pill-bg)" stroke="#1E293B" stroke-width="1" />
+    <circle cx="45" cy="124" r="3.5" fill="#FACC15" />
+    <text x="57" y="128" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">JavaScript</text>
+
+    <rect x="161" y="108" width="118" height="32" rx="8" fill="url(#pill-bg)" stroke="#1E293B" stroke-width="1" />
+    <circle cx="176" cy="124" r="3.5" fill="#2DD4BF" />
+    <text x="188" y="128" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">Python</text>
+
+    <rect x="292" y="108" width="118" height="32" rx="8" fill="url(#pill-bg)" stroke="#1E293B" stroke-width="1" />
+    <circle cx="307" cy="124" r="3.5" fill="#60A5FA" />
+    <text x="319" y="128" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">TypeScript</text>
+  </g>
+
+  <!-- ==================== CARD 2: FRAMEWORKS & LIBRARIES ==================== -->
+  <g>
+    <rect x="450" y="10" width="420" height="148" rx="14" fill="#0B111E" stroke="url(#card-border-indigo)" stroke-width="1.3" />
+    <polygon points="478,30 487,34.5 478,39 469,34.5" stroke="#818CF8" stroke-width="1.6" stroke-linejoin="round" />
+    <path d="M 469 38.5 L 478 43 L 487 38.5" stroke="#818CF8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="498" y="41" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="0.4">Frameworks &amp; Libraries</text>
+    <circle cx="848" cy="36" r="4" fill="#818CF8" filter="url(#led-glow)">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" begin="0.5s" repeatCount="indefinite" />
+    </circle>
+    <line x1="468" y1="53" x2="852" y2="53" stroke="#1E293B" stroke-width="1" />
+
+    <rect x="470" y="66" width="182" height="32" rx="8" fill="url(#pill-bg)" stroke="#1E293B" stroke-width="1" />
+    <circle cx="486" cy="82" r="3.5" fill="#38BDF8" />
+    <text x="500" y="86" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">React</text>
+
+    <rect x="668" y="66" width="182" height="32" rx="8" fill="url(#pill-bg)" stroke="#1E293B" stroke-width="1" />
+    <circle cx="684" cy="82" r="3.5" fill="#10B981" />
+    <text x="698" y="86" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">Node.js</text>
+
+    <rect x="470" y="108" width="182" height="32" rx="8" fill="url(#pill-bg)" stroke="#1E293B" stroke-width="1" />
+    <circle cx="486" cy="124" r="3.5" fill="#2DD4BF" />
+    <text x="500" y="128" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">TailwindCSS</text>
+  </g>
+
+  <!-- ==================== CARD 3: DATABASES & INFRASTRUCTURE ==================== -->
+  <g>
+    <rect x="10" y="176" width="420" height="138" rx="14" fill="#0B111E" stroke="url(#card-border-indigo)" stroke-width="1.3" />
+    <ellipse cx="38" cy="197" rx="7.5" ry="3" stroke="#2DD4BF" stroke-width="1.6" />
+    <path d="M 30.5 197 V 206 C 30.5 207.8 33.8 209 38 209 C 42.2 209 45.5 207.8 45.5 206 V 197" stroke="#2DD4BF" stroke-width="1.6" />
+    <text x="56" y="205" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="0.4">Databases &amp; Infrastructure</text>
+    <circle cx="408" cy="200" r="4" fill="#2DD4BF" filter="url(#led-glow)">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" begin="1.0s" repeatCount="indefinite" />
+    </circle>
+    <line x1="28" y1="218" x2="412" y2="218" stroke="#1E293B" stroke-width="1" />
+
+    <rect x="30" y="232" width="182" height="32" rx="8" fill="url(#pill-bg)" stroke="#1E293B" stroke-width="1" />
+    <circle cx="46" cy="248" r="3.5" fill="#38BDF8" />
+    <text x="60" y="252" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">Docker</text>
+
+    <rect x="228" y="232" width="182" height="32" rx="8" fill="url(#pill-bg)" stroke="#1E293B" stroke-width="1" />
+    <circle cx="244" cy="248" r="3.5" fill="#60A5FA" />
+    <text x="258" y="252" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">Google Cloud</text>
+
+    <rect x="30" y="272" width="182" height="32" rx="8" fill="url(#pill-bg)" stroke="#1E293B" stroke-width="1" />
+    <circle cx="46" cy="288" r="3.5" fill="#06B6D4" />
+    <text x="60" y="292" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">MySQL</text>
+
+    <rect x="228" y="272" width="182" height="32" rx="8" fill="url(#pill-bg)" stroke="#1E293B" stroke-width="1" />
+    <circle cx="244" cy="288" r="3.5" fill="#F8FAFC" />
+    <text x="258" y="292" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">Vercel</text>
+  </g>
+
+  <!-- ==================== CARD 4: ML & DATA ==================== -->
+  <g>
+    <rect x="450" y="176" width="420" height="138" rx="14" fill="#0B111E" stroke="url(#card-border-cyan)" stroke-width="1.3" />
+    <circle cx="473" cy="197" r="2.2" fill="#C084FC" />
+    <circle cx="473" cy="206" r="2.2" fill="#C084FC" />
+    <circle cx="484" cy="201.5" r="2.5" fill="#38BDF8" />
+    <line x1="475" y1="197.5" x2="482" y2="201" stroke="#A78BFA" stroke-width="1.3" />
+    <line x1="475" y1="205.5" x2="482" y2="202" stroke="#A78BFA" stroke-width="1.3" />
+    <text x="496" y="205" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="0.4">ML &amp; Data</text>
+    <circle cx="848" cy="200" r="4" fill="#C084FC" filter="url(#led-glow)">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" begin="1.5s" repeatCount="indefinite" />
+    </circle>
+    <line x1="468" y1="218" x2="852" y2="218" stroke="#1E293B" stroke-width="1" />
+
+    <rect x="470" y="232" width="182" height="32" rx="8" fill="url(#pill-bg)" stroke="#1E293B" stroke-width="1" />
+    <circle cx="486" cy="248" r="3.5" fill="#38BDF8" />
+    <text x="500" y="252" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">NumPy</text>
+
+    <rect x="668" y="232" width="182" height="32" rx="8" fill="url(#pill-bg)" stroke="#1E293B" stroke-width="1" />
+    <circle cx="684" cy="248" r="3.5" fill="#A5B4FC" />
+    <text x="698" y="252" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">Pandas</text>
+
+    <rect x="470" y="272" width="182" height="32" rx="8" fill="url(#pill-bg)" stroke="#1E293B" stroke-width="1" />
+    <circle cx="486" cy="288" r="3.5" fill="#F59E0B" />
+    <text x="500" y="292" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">scikit-learn</text>
+  </g>
+
+  <!-- ==================== CARD 5: DEV TOOLS ==================== -->
+  <g>
+    <rect x="10" y="332" width="860" height="100" rx="14" fill="#0B111E" stroke="url(#card-border-wide)" stroke-width="1.3" />
+    <path d="M 31 352 L 37 356.5 L 31 361 M 40 361 H 47" stroke="#2DD4BF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="57" y="361" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="0.4">Dev Tools</text>
+    <circle cx="848" cy="356" r="4" fill="#2DD4BF" filter="url(#led-glow)">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" begin="0.8s" repeatCount="indefinite" />
+    </circle>
+    <line x1="28" y1="374" x2="852" y2="374" stroke="#1E293B" stroke-width="1" />
+
+    <rect x="30" y="386" width="192" height="32" rx="8" fill="url(#pill-bg)" stroke="#1E293B" stroke-width="1" />
+    <circle cx="47" cy="402" r="3.5" fill="#F97316" />
+    <text x="61" y="406" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">Git</text>
+
+    <rect x="239" y="386" width="192" height="32" rx="8" fill="url(#pill-bg)" stroke="#1E293B" stroke-width="1" />
+    <circle cx="256" cy="402" r="3.5" fill="#E2E8F0" />
+    <text x="270" y="406" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">GitHub</text>
+
+    <rect x="448" y="386" width="192" height="32" rx="8" fill="url(#pill-bg)" stroke="#1E293B" stroke-width="1" />
+    <circle cx="465" cy="402" r="3.5" fill="#38BDF8" />
+    <text x="479" y="406" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">VS Code</text>
+
+    <rect x="657" y="386" width="192" height="32" rx="8" fill="url(#pill-bg)" stroke="#1E293B" stroke-width="1" />
+    <circle cx="674" cy="402" r="3.5" fill="#A855F7" />
+    <text x="688" y="406" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">Figma</text>
+  </g>
+</svg>
