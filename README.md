@@ -37,13 +37,13 @@
   <img src="./assets/neon-divider.svg" width="100%" alt="Divider" />
 </p>
 
-<!-- ========== CURRENTLY LEARNING ========== -->
+<!-- ========== CURRENTLY LEARNING (SINGLE ALIGNED ROW) ========== -->
 <h2 align="center">🚀 Currently Learning</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Learning-Data%20Structures%20%26%20Algorithms-06B6D4?style=for-the-badge&labelColor=0F172A&logo=leetcode&logoColor=2DD4BF" alt="Data Structures & Algorithms" />
-  <img src="https://img.shields.io/badge/Learning-Machine%20Learning-6366F1?style=for-the-badge&labelColor=0F172A&logo=tensorflow&logoColor=A5B4FC" alt="Machine Learning" />
-  <img src="https://img.shields.io/badge/Learning-Web%20Development-2DD4BF?style=for-the-badge&labelColor=0F172A&logo=html5&logoColor=2DD4BF" alt="Web Development" />
+  <img src="https://img.shields.io/badge/Learning-Data%20Structures%20%26%20Algorithms-06B6D4?style=for-the-badge&labelColor=0F172A&logo=leetcode&logoColor=2DD4BF" height="25" alt="Data Structures & Algorithms" />
+  <img src="https://img.shields.io/badge/Learning-Machine%20Learning-6366F1?style=for-the-badge&labelColor=0F172A&logo=tensorflow&logoColor=A5B4FC" height="25" alt="Machine Learning" />
+  <img src="https://img.shields.io/badge/Learning-Web%20Development-2DD4BF?style=for-the-badge&labelColor=0F172A&logo=html5&logoColor=2DD4BF" height="25" alt="Web Development" />
 </p>
 
 <br>
@@ -52,11 +52,46 @@
   <img src="./assets/neon-divider.svg" width="100%" alt="Divider" />
 </p>
 
-<!-- ========== TECH STACK ========== -->
+<!-- ========== TECH STACK (LOGOS + CYBER PILLS + KEYCAPS) ========== -->
 <h2 align="center">💻 Tech Stack</h2>
 
 <p align="center">
-  <img src="./assets/tech-stack.svg" width="100%" alt="Tech Stack" />
+  <img src="https://img.shields.io/badge/%E2%96%B8-Languages-0F172A?style=for-the-badge&labelColor=06B6D4" height="24" alt="Languages" /><br><br>
+  <img src="https://skillicons.dev/icons?i=cpp,c,css,js,py,ts&perline=6&theme=dark" height="48" alt="Languages" /><br>
+  <kbd>C++</kbd> <kbd>C</kbd> <kbd>CSS</kbd> <kbd>JavaScript</kbd> <kbd>Python</kbd> <kbd>TypeScript</kbd>
+</p>
+
+<br>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/%E2%96%B8-Frameworks%20%26%20Libraries-0F172A?style=for-the-badge&labelColor=6366F1" height="24" alt="Frameworks & Libraries" /><br><br>
+  <img src="https://skillicons.dev/icons?i=react,nodejs,tailwind&perline=3&theme=dark" height="48" alt="Frameworks & Libraries" /><br>
+  <kbd>React</kbd> <kbd>Node.js</kbd> <kbd>TailwindCSS</kbd>
+</p>
+
+<br>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/%E2%96%B8-Databases%20%26%20Infrastructure-0F172A?style=for-the-badge&labelColor=2DD4BF" height="24" alt="Databases & Infrastructure" /><br><br>
+  <img src="https://skillicons.dev/icons?i=docker,gcp,mysql,vercel&perline=4&theme=dark" height="48" alt="Databases & Infrastructure" /><br>
+  <kbd>Docker</kbd> <kbd>Google Cloud</kbd> <kbd>MySQL</kbd> <kbd>Vercel</kbd>
+</p>
+
+<br>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/%E2%96%B8-ML%20%26%20Data-0F172A?style=for-the-badge&labelColor=8B5CF6" height="24" alt="ML & Data" /><br><br>
+  <img src="https://img.shields.io/badge/NumPy-0F172A?style=for-the-badge&logo=numpy&logoColor=38BDF8" height="32" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Pandas-0F172A?style=for-the-badge&logo=pandas&logoColor=A5B4FC" height="32" alt="Pandas" />
+  <img src="https://img.shields.io/badge/scikit--learn-0F172A?style=for-the-badge&logo=scikitlearn&logoColor=F59E0B" height="32" alt="scikit-learn" />
+</p>
+
+<br>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/%E2%96%B8-Dev%20Tools-0F172A?style=for-the-badge&labelColor=38BDF8" height="24" alt="Dev Tools" /><br><br>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma&perline=4&theme=dark" height="48" alt="Dev Tools" /><br>
+  <kbd>Git</kbd> <kbd>GitHub</kbd> <kbd>VS Code</kbd> <kbd>Figma</kbd>
 </p>
 
 <br>
