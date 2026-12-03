@@ -5,8 +5,7 @@
 </p>
 
 <p align="center">
-  B.Tech student who loves solving problems with Data Structures & Algorithms.<br>
-  I build projects in C++, Python and JavaScript, and I'm exploring Machine Learning and Web Development.<br>
+  I build projects in C++, Python and JavaScript, and exploring Web Development.<br>
   Always learning, always building. 🚀
 </p>
 
@@ -15,7 +14,7 @@
 ## 🌐 Socials:
 
 <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://skillicons.dev/icons?i=linkedin" /></a>
-<a href="mailto:YOUR-EMAIL@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" /></a>
+<a href="mailto:@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" /></a>
 
 ## 💻 Tech Stack:
 
