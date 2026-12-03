@@ -1,4 +1,3 @@
-
 <!-- ========== ANIMATED CYBER CIRCUIT HEADER ========== -->
 <p align="center">
   <img src="./assets/cyber-header.svg" width="100%" alt="Cyber Circuit Header" />
@@ -56,35 +55,8 @@
 <!-- ========== TECH STACK ========== -->
 <h2 align="center">💻 Tech Stack</h2>
 
-<h3 align="center">👨‍💻 Languages</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,c,css,js,py,ts&perline=6&theme=dark" alt="Languages" /><br>
-  <code>C++</code> · <code>C</code> · <code>CSS</code> · <code>JavaScript</code> · <code>Python</code> · <code>TypeScript</code>
-</p>
-
-<h3 align="center">📦 Frameworks & Libraries</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nodejs,tailwind&perline=3&theme=dark" alt="Frameworks & Libraries" /><br>
-  <code>React</code> · <code>Node.js</code> · <code>TailwindCSS</code>
-</p>
-
-<h3 align="center">🗄️ Databases & Infrastructure</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=docker,gcp,mysql,vercel&perline=4&theme=dark" alt="Databases & Infrastructure" /><br>
-  <code>Docker</code> · <code>Google Cloud</code> · <code>MySQL</code> · <code>Vercel</code>
-</p>
-
-<h3 align="center">🧠 ML & Data</h3>
-<p align="center">
-  <img src="https://img.shields.io/badge/NumPy-0F172A?style=for-the-badge&logo=numpy&logoColor=38BDF8" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Pandas-0F172A?style=for-the-badge&logo=pandas&logoColor=A5B4FC" alt="Pandas" />
-  <img src="https://img.shields.io/badge/scikit--learn-0F172A?style=for-the-badge&logo=scikitlearn&logoColor=F59E0B" alt="scikit-learn" />
-</p>
-
-<h3 align="center">🔧 Dev Tools</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma&perline=4&theme=dark" alt="Dev Tools" /><br>
-  <code>Git</code> · <code>GitHub</code> · <code>VS Code</code> · <code>Figma</code>
+  <img src="./assets/tech-stack.svg" width="100%" alt="Tech Stack" />
 </p>
 
 <br>
