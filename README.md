@@ -14,7 +14,7 @@
 ## 🌐 Socials:
 
 <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://skillicons.dev/icons?i=linkedin" /></a>
-<a href="mailto:@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" /></a>
+<a href="mailto:himanshugangwar5752@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" /></a>
 
 ## 💻 Tech Stack:
 
