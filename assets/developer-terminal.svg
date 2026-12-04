@@ -84,13 +84,6 @@
       <tspan fill="#94A3B8">,</tspan>
     </text>
 
-    <text x="96" y="190" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="1.1s" fill="freeze" />
-      <tspan fill="#7DD3FC">goal</tspan>
-      <tspan fill="#94A3B8">: </tspan>
-      <tspan fill="#2DD4BF">"Crack GATE"</tspan>
-    </text>
-
     <text x="76" y="217" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="1.35s" fill="freeze" />
       <tspan fill="#FBBF24">}</tspan>
