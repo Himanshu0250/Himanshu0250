@@ -15,7 +15,7 @@
 
 <p align="center">
   I build projects in <b>C++</b>, <b>Python</b> and <b>JavaScript</b>, and I'm exploring <b>Web Development</b>.<br>
-  <sub><i>Always learning, always building. 🚀</i></sub>
+  <sub><i>Always learning, always building. </i></sub>
 </p>
 
 <!-- ========== DARK-TECH SOCIAL LINKS ========== -->
@@ -38,7 +38,7 @@
 </p>
 
 <!-- ========== CURRENTLY LEARNING (SINGLE ALIGNED ROW) ========== -->
-<h2 align="center">🚀 Currently Learning</h2>
+<h2 align="center">Currently Learning</h2>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Learning-Data%20Structures%20%26%20Algorithms-06B6D4?style=for-the-badge&labelColor=0F172A&logo=leetcode&logoColor=2DD4BF" height="25" alt="Data Structures & Algorithms" />
