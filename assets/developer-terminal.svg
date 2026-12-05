@@ -70,19 +70,6 @@
       <tspan fill="#94A3B8">,</tspan>
     </text>
 
-    <text x="96" y="163" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.85s" fill="freeze" />
-      <tspan fill="#7DD3FC">focus</tspan>
-      <tspan fill="#94A3B8">: </tspan>
-      <tspan fill="#C084FC">[</tspan>
-      <tspan fill="#2DD4BF">"DSA"</tspan>
-      <tspan fill="#94A3B8">, </tspan>
-      <tspan fill="#2DD4BF">"ML"</tspan>
-      <tspan fill="#94A3B8">, </tspan>
-      <tspan fill="#2DD4BF">"Web Dev"</tspan>
-      <tspan fill="#C084FC">]</tspan>
-      <tspan fill="#94A3B8">,</tspan>
-    </text>
 
     <text x="76" y="217" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="1.35s" fill="freeze" />
