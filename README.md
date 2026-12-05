@@ -5,7 +5,7 @@
 
 <!-- ========== ANIMATED TYPING INTRO ========== -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&duration=2600&pause=1000&color=2DD4BF&center=true&vCenter=true&width=720&lines=Hi+%F0%9F%91%8B,+I'm+Himanshu+Gangwar;B.Tech+Student+IIT+JODHPUR;Learning+DSA+%26+Building+Projects" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&duration=2600&pause=1000&color=2DD4BF&center=true&vCenter=true&width=720&lines=Hi+%F0%9F%91%8B,+I'm+Himanshu+Gangwar;B.Tech+Student;Learning+DSA+%26+Building+Projects" alt="Typing animation" />
 </p>
 
 <!-- ========== ANIMATED SYNTAX-HIGHLIGHTED TERMINAL ========== -->
@@ -15,7 +15,7 @@
 
 <p align="center">
   I build projects in <b>C++</b>, <b>Python</b> and <b>JavaScript</b>, and I'm exploring <b>Web Development</b>.<br>
-  <sub><i>Always learning, always building. </i></sub>
+  <sub><i>Always learning, always building. 🚀</i></sub>
 </p>
 
 <!-- ========== DARK-TECH SOCIAL LINKS ========== -->
@@ -38,7 +38,7 @@
 </p>
 
 <!-- ========== CURRENTLY LEARNING (SINGLE ALIGNED ROW) ========== -->
-<h2 align="center">Currently Learning</h2>
+<h2 align="center">🚀 Currently Learning</h2>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Learning-Data%20Structures%20%26%20Algorithms-06B6D4?style=for-the-badge&labelColor=0F172A&logo=leetcode&logoColor=2DD4BF" height="25" alt="Data Structures & Algorithms" />
@@ -102,7 +102,7 @@
 
 <!-- ========== ANIMATED QUOTE & PROFILE VIEWS ========== -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3500&pause=1500&color=38BDF8&background=0F172A&radius=10&center=true&vCenter=true&width=620&height=52&lines=%22Talk+is+cheap.+Show+me+the+code.%22;Keep+learning.+Keep+building.+Keep+shipping." alt="Quote" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3500&pause=1500&color=38BDF8&background=0F172A&radius=10&center=true&vCenter=true&width=620&height=52&lines=Keep+learning.+Keep+building.+Keep+shipping." alt="Quote" />
 </p>
 
 <p align="center">
@@ -112,4 +112,5 @@
 <!-- ========== ANIMATED CYBER HORIZON FOOTER ========== -->
 <p align="center">
   <img src="./assets/cyber-footer.svg" width="100%" alt="Cyber Horizon Footer" />
+</p>  <img src="./assets/cyber-footer.svg" width="100%" alt="Cyber Horizon Footer" />
 </p>
