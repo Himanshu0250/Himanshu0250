@@ -109,8 +109,3 @@
   <img src="https://komarev.com/ghpvc/?username=Himanshu0250&label=Profile+views&color=6366f1&style=for-the-badge" alt="Profile views" />
 </p>
 
-<!-- ========== ANIMATED CYBER HORIZON FOOTER ========== -->
-<p align="center">
-  <img src="./assets/cyber-footer.svg" width="100%" alt="Cyber Horizon Footer" />
-</p>  <img src="./assets/cyber-footer.svg" width="100%" alt="Cyber Horizon Footer" />
-</p>
