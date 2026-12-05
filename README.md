@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  I build projects in <b>C++</b>, <b>Python</b> and <b>JavaScript</b>, and I'm exploring <b>Web Development</b>.<br>
+  
   <sub><i>Always learning, always building. 🚀</i></sub>
 </p>
 
