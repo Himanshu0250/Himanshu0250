@@ -13,11 +13,6 @@
   <img src="./assets/developer-terminal.svg" alt="Developer Terminal Card" />
 </p>
 
-<p align="center">
-  
-  <sub><i>Always learning, always building. 🚀</i></sub>
-</p>
-
 <!-- ========== DARK-TECH SOCIAL LINKS ========== -->
 <p align="center">
   <a href="https://www.linkedin.com/in/himanshu-gangwar-04b293388/">
