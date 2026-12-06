@@ -33,7 +33,7 @@
 </p>
 
 <!-- ========== CURRENTLY LEARNING (SINGLE ALIGNED ROW) ========== -->
-<h2 align="center">🚀 Currently Learning</h2>
+<h2 align="center">Currently Learning</h2>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Learning-Data%20Structures%20%26%20Algorithms-06B6D4?style=for-the-badge&labelColor=0F172A&logo=leetcode&logoColor=2DD4BF" height="25" alt="Data Structures & Algorithms" />
