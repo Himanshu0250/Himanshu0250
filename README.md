@@ -52,8 +52,8 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/%E2%96%B8-Languages-0F172A?style=for-the-badge&labelColor=06B6D4" height="24" alt="Languages" /><br><br>
-  <img src="https://skillicons.dev/icons?i=cpp,c,css,js,py,ts&perline=6&theme=dark" height="48" alt="Languages" /><br>
-  <kbd>C++</kbd> <kbd>C</kbd> <kbd>CSS</kbd> <kbd>JavaScript</kbd> <kbd>Python</kbd> <kbd>TypeScript</kbd>
+  <img src="https://skillicons.dev/icons?i=cpp,c,css,js,py,ts,ruby&perline=7&theme=dark" height="48" alt="Languages" /><br>
+  <kbd>C++</kbd> <kbd>C</kbd> <kbd>CSS</kbd> <kbd>JavaScript</kbd> <kbd>Python</kbd> <kbd>TypeScript</kbd> <kbd>Ruby</kbd>
 </p>
 
 <br>
@@ -103,4 +103,3 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Himanshu0250&label=Profile+views&color=6366f1&style=for-the-badge" alt="Profile views" />
 </p>
-
