@@ -10,26 +10,35 @@
   ],
   "skills": {
     "Languages": [
+      ["C++", "cplusplus"],
+      ["C", "c"],
+      ["CSS", "css3"],
       ["JavaScript", "javascript"],
       ["Python", "python"],
-      ["HTML", "html5"],
-      ["CSS", "css3"]
+      ["TypeScript", "typescript"],
+      ["Ruby", "ruby"]
     ],
-    "Frontend": [
+    "Frameworks & Libraries": [
       ["React", "react"],
-      ["Tailwind CSS", "tailwindcss"],
-      ["Bootstrap", "bootstrap"]
-    ],
-    "Backend & Data": [
       ["Node.js", "nodedotjs"],
-      ["Express", "express"],
-      ["MongoDB", "mongodb"]
+      ["Tailwind CSS", "tailwindcss"]
     ],
-    "Tools": [
+    "Databases & Infrastructure": [
+      ["Docker", "docker"],
+      ["Google Cloud", "googlecloud"],
+      ["MySQL", "mysql"],
+      ["Vercel", "vercel"]
+    ],
+    "ML & Data": [
+      ["NumPy", "numpy"],
+      ["Pandas", "pandas"],
+      ["scikit-learn", "scikitlearn"]
+    ],
+    "Dev Tools": [
       ["Git", "git"],
+      ["GitHub", "github"],
       ["VS Code", "visualstudiocode"],
-      ["Postman", "postman"],
-      ["Vite", "vite"]
+      ["Figma", "figma"]
     ]
   },
   "crawl": [
