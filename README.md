@@ -54,4 +54,4 @@
   <!---->
 </div>
 
-<p align="center"><sub></sub></p>
+<p align="center"></p>
