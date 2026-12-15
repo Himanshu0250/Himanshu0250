@@ -18,8 +18,8 @@
 <img src="https://raw.githubusercontent.com/Himanshu0250/Himanshu0250/a6107cd97cb26dd6bc0862c67683a1444884c9d8/skills.svg" width="100%" alt="My stack" />
 
 <!-- PINNED:START -->
-<a href="https://github.com/Himanshu0250/MemoryMate"><img src="https://raw.githubusercontent.com/Himanshu0250/Himanshu0250/a6107cd97cb26dd6bc0862c67683a1444884c9d8/repo-MemoryMate.svg" width="49%" alt="MemoryMate: MemoryMate is an AI-powered personal memory assistant built with open-source AI, helping users store, retrieve, and understand meaningful memories, people, events, and preferences." /></a>
-<a href="https://github.com/Himanshu0250/Complete-React"><img src="https://raw.githubusercontent.com/Himanshu0250/Himanshu0250/a6107cd97cb26dd6bc0862c67683a1444884c9d8/repo-Complete-React.svg" width="49%" alt="Complete-React: Modern React web application built with reusable components, responsive UI, routing, and interactive frontend features." /></a>
+<a href="https://github.com/Himanshu0250/MemoryMate"><img src="https://raw.githubusercontent.com/Himanshu0250/Himanshu0250/output/repo-MemoryMate.svg" width="49%" alt="MemoryMate: MemoryMate is an AI-powered personal memory assistant built with open-source AI, helping users store, retrieve, and understand meaningful memories, people, events, and preferences." /></a>
+<a href="https://github.com/Himanshu0250/Complete-React"><img src="https://raw.githubusercontent.com/Himanshu0250/Himanshu0250/output/repo-Complete-React.svg" width="49%" alt="Complete-React: Modern React web application built with reusable components, responsive UI, routing, and interactive frontend features." /></a>
 <!-- PINNED:END -->
 
 <img src="https://raw.githubusercontent.com/Himanshu0250/Himanshu0250/a6107cd97cb26dd6bc0862c67683a1444884c9d8/saber-green.svg" width="100%" alt="Green saber divider" />
