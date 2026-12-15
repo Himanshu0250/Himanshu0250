@@ -1,35 +1,105 @@
-<div align="center">
+<!-- ========== ANIMATED CYBER CIRCUIT HEADER ========== -->
+<p align="center">
+  <img src="./assets/cyber-header.svg" width="100%" alt="Cyber Circuit Header" />
+</p>
 
-<img src="https://raw.githubusercontent.com/Himanshu/Himanshu/74de87fbb5d577a9869461845b63ccaf6d367582/hero.svg" width="100%" alt="Aditya Vardhan Sivalanka, Data Scientist, ML Engineer and Software Engineer, over a starship jumping to hyperspace" />
+<!-- ========== ANIMATED TYPING INTRO ========== -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&duration=2600&pause=1000&color=2DD4BF&center=true&vCenter=true&width=720&lines=Hi+%F0%9F%91%8B,+I'm+Himanshu+Gangwar;B.Tech+Student+at+IIT+JODHPUR;" alt="Typing animation" />
+</p>
 
-<img src="https://raw.githubusercontent.com/Himanshu/Himanshu/74de87fbb5d577a9869461845b63ccaf6d367582/saber-blue.svg" width="100%" alt="Blue lightsaber divider" />
+<!-- ========== ANIMATED SYNTAX-HIGHLIGHTED TERMINAL ========== -->
+<p align="center">
+  <img src="./assets/developer-terminal.svg" alt="Developer Terminal Card" />
+</p>
 
-<img src="https://raw.githubusercontent.com/adityavdn/adityavdn/74de87fbb5d577a9869461845b63ccaf6d367582/crawl.svg" width="100%" alt="Opening crawl: a data scientist in London building systems end to end, from raw data through modelling to tools people use" />
+<!-- ========== DARK-TECH SOCIAL LINKS ========== -->
+<p align="center">
+  <a href="https://www.linkedin.com/in/himanshu-gangwar-04b293388/">
+    <img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
+  </a>
+  <a href="mailto:himanshugangwar5752@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-0F172A?style=for-the-badge&logo=gmail&logoColor=F43F5E" alt="Gmail" />
+  </a>
+  <a href="https://github.com/Himanshu0250">
+    <img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=2DD4BF" alt="GitHub" />
+  </a>
+</p>
 
-<a href="https://github.com/adityavdn?tab=repositories"><img src="https://raw.githubusercontent.com/adityavdn/adityavdn/74de87fbb5d577a9869461845b63ccaf6d367582/city.svg" width="100%" alt="Contribution city: a floating Imperial platform in space, one tower rises for every day I contributed this year" /></a>
+<br>
 
-<img src="https://raw.githubusercontent.com/adityavdn/adityavdn/74de87fbb5d577a9869461845b63ccaf6d367582/stats.svg" width="100%" alt="Contribution stats: totals, active days, busiest day, streaks and weekly activity" />
+<p align="center">
+  <img src="./assets/neon-divider.svg" width="100%" alt="Divider" />
+</p>
 
-<img src="https://raw.githubusercontent.com/adityavdn/adityavdn/74de87fbb5d577a9869461845b63ccaf6d367582/languages.svg" width="49%" alt="Language hologram: languages used across my public repositories" />
-<img src="https://raw.githubusercontent.com/adityavdn/adityavdn/74de87fbb5d577a9869461845b63ccaf6d367582/activity.svg" width="49%" alt="Transmission log: my latest public GitHub activity" />
+<!-- ========== CURRENTLY LEARNING (SINGLE ALIGNED ROW) ========== -->
+<h2 align="center">Currently Learning</h2>
 
-<img src="https://raw.githubusercontent.com/adityavdn/adityavdn/74de87fbb5d577a9869461845b63ccaf6d367582/saber-red.svg" width="100%" alt="Red lightsaber divider" />
+<p align="center">
+  <img src="https://img.shields.io/badge/Learning-Data%20Structures%20%26%20Algorithms-06B6D4?style=for-the-badge&labelColor=0F172A&logo=leetcode&logoColor=2DD4BF" height="25" alt="Data Structures & Algorithms" />
+  <img src="https://img.shields.io/badge/Learning-Machine%20Learning-6366F1?style=for-the-badge&labelColor=0F172A&logo=tensorflow&logoColor=A5B4FC" height="25" alt="Machine Learning" />
+  <img src="https://img.shields.io/badge/Learning-Web%20Development-2DD4BF?style=for-the-badge&labelColor=0F172A&logo=html5&logoColor=2DD4BF" height="25" alt="Web Development" />
+</p>
 
-<img src="https://raw.githubusercontent.com/adityavdn/adityavdn/74de87fbb5d577a9869461845b63ccaf6d367582/skills.svg" width="100%" alt="Stack: JavaScript, TypeScript, Python, Java, C++, PHP, React, Next.js, HTML, CSS, Tailwind, Bootstrap, Node.js, Express, MySQL, PostgreSQL, MongoDB, Redis, SQLite, Docker, Kubernetes, AWS, GCP, Azure, Jenkins, Git, VS Code, Figma, Postman, Webpack, Vite" />
+<br>
 
-<!-- PINNED:START -->
-<a href="https://github.com/adityavdn/Belarus-Car-Price-Prediction"><img src="https://raw.githubusercontent.com/adityavdn/adityavdn/74de87fbb5d577a9869461845b63ccaf6d367582/repo-Belarus-Car-Price-Prediction.svg" width="49%" alt="Belarus-Car-Price-Prediction: Regression model predicting used-car prices in the Belarus market from vehicle specs, age and mileage." /></a>
-<a href="https://github.com/adityavdn/Breast-Cancer-Prediction"><img src="https://raw.githubusercontent.com/adityavdn/adityavdn/74de87fbb5d577a9869461845b63ccaf6d367582/repo-Breast-Cancer-Prediction.svg" width="49%" alt="Breast-Cancer-Prediction: Classifier predicting whether a breast mass is malignant or benign from FNA cell-nuclei features (Wisconsin dataset)." /></a>
-<a href="https://github.com/adityavdn/Calgary-Crime-Data-Analysis-and-Neural-Network-Model"><img src="https://raw.githubusercontent.com/adityavdn/adityavdn/74de87fbb5d577a9869461845b63ccaf6d367582/repo-Calgary-Crime-Data-Analysis-and-Neural-Network-Model.svg" width="49%" alt="Calgary-Crime-Data-Analysis-and-Neural-Network-Model: " /></a>
-<a href="https://github.com/adityavdn/Delhi-House-Price-Prediction"><img src="https://raw.githubusercontent.com/adityavdn/adityavdn/74de87fbb5d577a9869461845b63ccaf6d367582/repo-Delhi-House-Price-Prediction.svg" width="49%" alt="Delhi-House-Price-Prediction: " /></a>
-<a href="https://github.com/adityavdn/flower-classification-deep-learning"><img src="https://raw.githubusercontent.com/adityavdn/adityavdn/74de87fbb5d577a9869461845b63ccaf6d367582/repo-flower-classification-deep-learning.svg" width="49%" alt="flower-classification-deep-learning: Deep-learning image classifier (EfficientNetB0) for 102 flower species from the Oxford Flowers dataset." /></a>
-<a href="https://github.com/adityavdn/Cardiovascular-Disease-Prediction"><img src="https://raw.githubusercontent.com/adityavdn/adityavdn/74de87fbb5d577a9869461845b63ccaf6d367582/repo-Cardiovascular-Disease-Prediction.svg" width="49%" alt="Cardiovascular-Disease-Prediction: " /></a>
-<!-- PINNED:END -->
+<p align="center">
+  <img src="./assets/neon-divider.svg" width="100%" alt="Divider" />
+</p>
 
-<img src="https://raw.githubusercontent.com/adityavdn/adityavdn/74de87fbb5d577a9869461845b63ccaf6d367582/saber-green.svg" width="100%" alt="Green lightsaber divider" />
+<!-- ========== TECH STACK (LOGOS + CYBER PILLS + KEYCAPS) ========== -->
+<h2 align="center">💻 Tech Stack</h2>
 
-<img src="https://raw.githubusercontent.com/adityavdn/adityavdn/74de87fbb5d577a9869461845b63ccaf6d367582/footer.svg" width="100%" alt="May the source be with you" />
+<p align="center">
+  <img src="https://img.shields.io/badge/%E2%96%B8-Languages-0F172A?style=for-the-badge&labelColor=06B6D4" height="24" alt="Languages" /><br><br>
+  <img src="https://skillicons.dev/icons?i=cpp,c,css,js,py,ts,ruby&perline=7&theme=dark" height="48" alt="Languages" /><br>
+  <kbd>C++</kbd> <kbd>C</kbd> <kbd>CSS</kbd> <kbd>JavaScript</kbd> <kbd>Python</kbd> <kbd>TypeScript</kbd> <kbd>Ruby</kbd>
+</p>
 
-<sub>Want a profile like this? It is open source: <a href="https://github.com/adityavdn/galactic-profile"><b>galactic-profile</b></a>, a template that builds itself every day.</sub>
+<br>
 
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/%E2%96%B8-Frameworks%20%26%20Libraries-0F172A?style=for-the-badge&labelColor=6366F1" height="24" alt="Frameworks & Libraries" /><br><br>
+  <img src="https://skillicons.dev/icons?i=react,nodejs,tailwind&perline=3&theme=dark" height="48" alt="Frameworks & Libraries" /><br>
+  <kbd>React</kbd> <kbd>Node.js</kbd> <kbd>TailwindCSS</kbd>
+</p>
+
+<br>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/%E2%96%B8-Databases%20%26%20Infrastructure-0F172A?style=for-the-badge&labelColor=2DD4BF" height="24" alt="Databases & Infrastructure" /><br><br>
+  <img src="https://skillicons.dev/icons?i=docker,gcp,mysql,vercel&perline=4&theme=dark" height="48" alt="Databases & Infrastructure" /><br>
+  <kbd>Docker</kbd> <kbd>Google Cloud</kbd> <kbd>MySQL</kbd> <kbd>Vercel</kbd>
+</p>
+
+<br>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/%E2%96%B8-ML%20%26%20Data-0F172A?style=for-the-badge&labelColor=8B5CF6" height="24" alt="ML & Data" /><br><br>
+  <img src="https://img.shields.io/badge/NumPy-0F172A?style=for-the-badge&logo=numpy&logoColor=38BDF8" height="32" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Pandas-0F172A?style=for-the-badge&logo=pandas&logoColor=A5B4FC" height="32" alt="Pandas" />
+  <img src="https://img.shields.io/badge/scikit--learn-0F172A?style=for-the-badge&logo=scikitlearn&logoColor=F59E0B" height="32" alt="scikit-learn" />
+</p>
+
+<br>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/%E2%96%B8-Dev%20Tools-0F172A?style=for-the-badge&labelColor=38BDF8" height="24" alt="Dev Tools" /><br><br>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma&perline=4&theme=dark" height="48" alt="Dev Tools" /><br>
+  <kbd>Git</kbd> <kbd>GitHub</kbd> <kbd>VS Code</kbd> <kbd>Figma</kbd>
+</p>
+
+<br>
+
+<p align="center">
+  <img src="./assets/neon-divider.svg" width="100%" alt="Divider" />
+</p>
+
+<!-- ========== ANIMATED QUOTE & PROFILE VIEWS ========== -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3500&pause=1500&color=38BDF8&background=0F172A&radius=10&center=true&vCenter=true&width=620&height=52&lines=Keep+learning.+Keep+building.+Keep+shipping." alt="Quote" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Himanshu0250&label=Profile+views&color=6366f1&style=for-the-badge" alt="Profile views" />
+</p>
