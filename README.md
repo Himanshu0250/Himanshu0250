@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/adityavdn/adityavdn/74de87fbb5d577a9869461845b63ccaf6d367582/hero.svg" width="100%" alt="Aditya Vardhan Sivalanka, Data Scientist, ML Engineer and Software Engineer, over a starship jumping to hyperspace" />
+<img src="https://raw.githubusercontent.com/Himanshu/Himanshu/74de87fbb5d577a9869461845b63ccaf6d367582/hero.svg" width="100%" alt="Aditya Vardhan Sivalanka, Data Scientist, ML Engineer and Software Engineer, over a starship jumping to hyperspace" />
 
-<img src="https://raw.githubusercontent.com/adityavdn/adityavdn/74de87fbb5d577a9869461845b63ccaf6d367582/saber-blue.svg" width="100%" alt="Blue lightsaber divider" />
+<img src="https://raw.githubusercontent.com/Himanshu/Himanshu/74de87fbb5d577a9869461845b63ccaf6d367582/saber-blue.svg" width="100%" alt="Blue lightsaber divider" />
 
 <img src="https://raw.githubusercontent.com/adityavdn/adityavdn/74de87fbb5d577a9869461845b63ccaf6d367582/crawl.svg" width="100%" alt="Opening crawl: a data scientist in London building systems end to end, from raw data through modelling to tools people use" />
 
