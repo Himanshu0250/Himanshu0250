@@ -1,105 +1,129 @@
-<!-- ========== ANIMATED CYBER CIRCUIT HEADER ========== -->
-<p align="center">
-  <img src="./assets/cyber-header.svg" width="100%" alt="Cyber Circuit Header" />
-</p>
 
-<!-- ========== ANIMATED TYPING INTRO ========== -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&duration=2600&pause=1000&color=2DD4BF&center=true&vCenter=true&width=720&lines=Hi+%F0%9F%91%8B,+I'm+Himanshu+Gangwar;B.Tech+Student+at+IIT+JODHPUR;" alt="Typing animation" />
-</p>
+<div align="center">
 
-<!-- ========== ANIMATED SYNTAX-HIGHLIGHTED TERMINAL ========== -->
-<p align="center">
-  <img src="./assets/developer-terminal.svg" alt="Developer Terminal Card" />
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:06b6d4&height=190&section=header&text=Himanshu%20Gangwar&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Building%20for%20the%20web%20%7C%20Contributing%20to%20open%20source&descAlignY=58&descSize=15" />
 
-<!-- ========== DARK-TECH SOCIAL LINKS ========== -->
-<p align="center">
-  <a href="https://www.linkedin.com/in/himanshu-gangwar-04b293388/">
-    <img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
-  </a>
-  <a href="mailto:himanshugangwar5752@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-0F172A?style=for-the-badge&logo=gmail&logoColor=F43F5E" alt="Gmail" />
-  </a>
-  <a href="https://github.com/Himanshu0250">
-    <img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=2DD4BF" alt="GitHub" />
-  </a>
-</p>
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=700&lines=Software+Developer;Open-Source+Contributor;React+%7C+JavaScript+%7C+Python;Learning%2C+building%2C+and+shipping+every+day" />
+</a>
 
-<br>
+<br/>
 
-<p align="center">
-  <img src="./assets/neon-divider.svg" width="100%" alt="Divider" />
-</p>
+<img src="https://komarev.com/ghpvc/?username=Himanshu0250&style=for-the-badge&color=0891b2&label=PROFILE+VIEWS" />
 
-<!-- ========== CURRENTLY LEARNING (SINGLE ALIGNED ROW) ========== -->
-<h2 align="center">Currently Learning</h2>
+</div>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Learning-Data%20Structures%20%26%20Algorithms-06B6D4?style=for-the-badge&labelColor=0F172A&logo=leetcode&logoColor=2DD4BF" height="25" alt="Data Structures & Algorithms" />
-  <img src="https://img.shields.io/badge/Learning-Machine%20Learning-6366F1?style=for-the-badge&labelColor=0F172A&logo=tensorflow&logoColor=A5B4FC" height="25" alt="Machine Learning" />
-  <img src="https://img.shields.io/badge/Learning-Web%20Development-2DD4BF?style=for-the-badge&labelColor=0F172A&logo=html5&logoColor=2DD4BF" height="25" alt="Web Development" />
-</p>
+---
 
-<br>
+## `whoami`
 
-<p align="center">
-  <img src="./assets/neon-divider.svg" width="100%" alt="Divider" />
-</p>
+```bash
+$ whoami
+Himanshu Gangwar
 
-<!-- ========== TECH STACK (LOGOS + CYBER PILLS + KEYCAPS) ========== -->
-<h2 align="center">💻 Tech Stack</h2>
+$ role
+Software Developer | Open-Source Contributor
 
-<p align="center">
-  <img src="https://img.shields.io/badge/%E2%96%B8-Languages-0F172A?style=for-the-badge&labelColor=06B6D4" height="24" alt="Languages" /><br><br>
-  <img src="https://skillicons.dev/icons?i=cpp,c,css,js,py,ts,ruby&perline=7&theme=dark" height="48" alt="Languages" /><br>
-  <kbd>C++</kbd> <kbd>C</kbd> <kbd>CSS</kbd> <kbd>JavaScript</kbd> <kbd>Python</kbd> <kbd>TypeScript</kbd> <kbd>Ruby</kbd>
-</p>
+$ interests
+Full-Stack Development
+Machine Learning
+Open Source Engineering
 
-<br>
+$ philosophy
+Learn by building. Improve by contributing.
+```
 
-<p align="center">
-  <img src="https://img.shields.io/badge/%E2%96%B8-Frameworks%20%26%20Libraries-0F172A?style=for-the-badge&labelColor=6366F1" height="24" alt="Frameworks & Libraries" /><br><br>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,tailwind&perline=3&theme=dark" height="48" alt="Frameworks & Libraries" /><br>
-  <kbd>React</kbd> <kbd>Node.js</kbd> <kbd>TailwindCSS</kbd>
-</p>
+I'm a developer who enjoys turning ideas into useful software. I love exploring new technologies, solving practical problems, and contributing to open-source projects.
 
-<br>
+- 💻 Interested in Software Development and Full-Stack Engineering.
+- 🌱 Exploring **React, JavaScript, Python, MERN and Machine Learning**.
+- 🤝 Contributing to **openSUSE and Sugar Labs**.
+- 🚀 Building projects and learning through real-world development.
+- 🎯 Focused on clean code, accessibility and continuous improvement.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/%E2%96%B8-Databases%20%26%20Infrastructure-0F172A?style=for-the-badge&labelColor=2DD4BF" height="24" alt="Databases & Infrastructure" /><br><br>
-  <img src="https://skillicons.dev/icons?i=docker,gcp,mysql,vercel&perline=4&theme=dark" height="48" alt="Databases & Infrastructure" /><br>
-  <kbd>Docker</kbd> <kbd>Google Cloud</kbd> <kbd>MySQL</kbd> <kbd>Vercel</kbd>
-</p>
+---
 
-<br>
+## `tech_stack`
 
-<p align="center">
-  <img src="https://img.shields.io/badge/%E2%96%B8-ML%20%26%20Data-0F172A?style=for-the-badge&labelColor=8B5CF6" height="24" alt="ML & Data" /><br><br>
-  <img src="https://img.shields.io/badge/NumPy-0F172A?style=for-the-badge&logo=numpy&logoColor=38BDF8" height="32" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Pandas-0F172A?style=for-the-badge&logo=pandas&logoColor=A5B4FC" height="32" alt="Pandas" />
-  <img src="https://img.shields.io/badge/scikit--learn-0F172A?style=for-the-badge&logo=scikitlearn&logoColor=F59E0B" height="32" alt="scikit-learn" />
-</p>
+<div align="center">
 
-<br>
+<img src="https://skillicons.dev/icons?i=python,javascript,react,nodejs,express,mongodb,html,css,git,github,vite&perline=6" />
 
-<p align="center">
-  <img src="https://img.shields.io/badge/%E2%96%B8-Dev%20Tools-0F172A?style=for-the-badge&labelColor=38BDF8" height="24" alt="Dev Tools" /><br><br>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma&perline=4&theme=dark" height="48" alt="Dev Tools" /><br>
-  <kbd>Git</kbd> <kbd>GitHub</kbd> <kbd>VS Code</kbd> <kbd>Figma</kbd>
-</p>
+</div>
 
-<br>
+---
 
-<p align="center">
-  <img src="./assets/neon-divider.svg" width="100%" alt="Divider" />
-</p>
+## `featured_projects`
 
-<!-- ========== ANIMATED QUOTE & PROFILE VIEWS ========== -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3500&pause=1500&color=38BDF8&background=0F172A&radius=10&center=true&vCenter=true&width=620&height=52&lines=Keep+learning.+Keep+building.+Keep+shipping." alt="Quote" />
-</p>
+<table>
+<tr>
+<td width="50%">
+<h3>🧠 MemoryMate</h3>
+<p>A memory-focused application for organizing memories and related information.</p>
+<a href="https://github.com/Himanshu0250/MemoryMate">View Repository →</a>
+</td>
+<td width="50%">
+<h3>⚛️ Complete React</h3>
+<p>A hands-on collection of React learning projects and experiments.</p>
+<a href="https://github.com/Himanshu0250/Complete-React">View Repository →</a>
+</td>
+</tr>
+</table>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Himanshu0250&label=Profile+views&color=6366f1&style=for-the-badge" alt="Profile views" />
-</p>
+---
+
+## `open_source`
+
+I enjoy contributing to real-world projects, learning from maintainers, and collaborating with the open-source community.
+
+| Project | Contribution Area |
+|---|---|
+| [openSUSE](https://github.com/openSUSE/open-build-service) | Open Build Service |
+| [Sugar Labs](https://github.com/sugarlabs/musicblocks) | Music Blocks |
+
+---
+
+## `github_stats`
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Himanshu0250&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" />
+
+<img width="49%" src="https://streak-stats.demolab.com?user=Himanshu0250&theme=tokyonight&hide_border=true" />
+
+<br/><br/>
+
+<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=Himanshu0250&theme=tokyo-night&hide_border=true&area=true" />
+
+</div>
+
+---
+
+## `currently_learning`
+
+```text
+> Full-Stack Development
+> Open-Source Engineering
+> Machine Learning
+> Software Architecture
+```
+
+---
+
+## `connect`
+
+<div align="center">
+
+<a href="https://github.com/Himanshu0250">
+<img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github" />
+</a>
+
+<br/><br/>
+
+### Thanks for visiting my profile! 👋
+
+**Keep Learning. Keep Building. Keep Contributing.**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:312e81,100:0f172a&height=100&section=footer" />
+
+</div>
