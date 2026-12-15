@@ -1,0 +1,49 @@
+{
+  "_help": "Himanshu Gangwar - Galactic Developer Profile",
+  "user": "Himanshu0250",
+  "name": "Himanshu Gangwar",
+  "role": "Software Developer & Open-Source Contributor",
+  "tagline": "Building software, contributing to open source, exploring AI.",
+  "fallback_repos": [
+    "MemoryMate",
+    "Complete-React"
+  ],
+  "skills": {
+    "Languages": [
+      ["JavaScript", "javascript"],
+      ["Python", "python"],
+      ["HTML", "html5"],
+      ["CSS", "css3"]
+    ],
+    "Frontend": [
+      ["React", "react"],
+      ["Tailwind CSS", "tailwindcss"],
+      ["Bootstrap", "bootstrap"]
+    ],
+    "Backend & Data": [
+      ["Node.js", "nodedotjs"],
+      ["Express", "express"],
+      ["MongoDB", "mongodb"]
+    ],
+    "Tools": [
+      ["Git", "git"],
+      ["VS Code", "visualstudiocode"],
+      ["Postman", "postman"],
+      ["Vite", "vite"]
+    ]
+  },
+  "crawl": [
+    ["EPISODE I", "episode"],
+    ["THE DEVELOPER AWAKENS", "title"],
+    ["", "gap"],
+    ["In a galaxy driven by code,", "body"],
+    ["a developer begins a journey", "body"],
+    ["through open-source projects,", "body"],
+    ["modern web technologies, and AI.", "body"],
+    ["", "gap"],
+    ["Contributing to open source,", "body"],
+    ["building meaningful applications,", "body"],
+    ["and learning something new", "body"],
+    ["with every commit.", "body"]
+  ]
+}
