@@ -1,73 +1,190 @@
-<div align="center">
+# Hi, I'm HIMANSHU GANGWAR👋
 
-# Hi, I'm Himanshu Gangwar 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./light.svg">
+  <img src="./dark.svg" alt="Vaibhav Khushalani — AI Engineer, Full-Stack Engineer and AI & SaaS Builder">
+</picture>
 
-### Software Developer · Open-Source Contributor
-
-I enjoy building web applications, exploring machine learning, and contributing to open-source projects.
-
-<p>
-  <a href="https://github.com/Himanshu0250">
-    <img src="https://img.shields.io/badge/GitHub-Himanshu0250-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
-  </a>
+<p align="center">
+  <b>AI Engineer · Full-Stack Engineer · Backend Systems · AI & SaaS Builder</b>
 </p>
 
-</div>
+<p align="center">
+  🤖 AI / LLMs &nbsp;·&nbsp; 🐍 Python &nbsp;·&nbsp; ⚡ AWS Lambda &nbsp;·&nbsp; ⚛️ React / Next.js
+  &nbsp;·&nbsp; ⚙️ Node.js &nbsp;·&nbsp; ☁️ AWS &nbsp;·&nbsp; 🧠 System Design
+</p>
+
+I build **AI-powered products, scalable backend systems, SaaS platforms, automation workflows, and production web applications**.
+
+My current engineering interests sit at the intersection of **AI/LLMs, Python, serverless systems, full-stack development, backend architecture, and developer automation**.
 
 ---
 
-## 👨‍💻 About Me
+## 🤖 What I Build
 
-- 💻 Interested in **software development, full-stack web development, and machine learning**.
-- 🌱 Building projects with **React, JavaScript, Python, and the MERN stack**.
-- 🤝 Contributing to open-source communities, including **openSUSE** and **Sugar Labs**.
-- 🚀 I enjoy learning by building, debugging, reviewing code, and collaborating with developers.
-
-## 🛠️ Tech Stack
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge" alt="Machine Learning" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</p>
-
-## 🚀 Projects
-
-| Project | Description |
-| --- | --- |
-| [MemoryMate](https://github.com/Himanshu0250/MemoryMate) | A memory-focused application with features for organizing memories and related information. |
-| [Complete React](https://github.com/Himanshu0250/Complete-React) | A collection of React learning projects and hands-on practice. |
-
-## 🌍 Open Source
-
-I’m interested in contributing to projects where I can learn from maintainers, improve real-world software, and collaborate with the community.
-
-- **[openSUSE / Open Build Service](https://github.com/openSUSE/open-build-service)** — Contributing to the Open Build Service.
-- **[Sugar Labs / Music Blocks](https://github.com/sugarlabs/musicblocks)** — Working with an open-source music-learning platform.
-
-## 📊 GitHub
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=Himanshu0250&show_icons=true&hide_border=true&rank_icon=github" alt="Himanshu's GitHub stats" />
-</p>
-<p>
-  <img src="https://streak-stats.demolab.com?user=Himanshu0250&hide_border=true" alt="Himanshu's GitHub streak" />
-</p>
-
-## 🤝 Connect
-
-- GitHub: [@Himanshu0250](https://github.com/Himanshu0250)
+- 🧠 **AI / LLM applications** — LLM integrations, AI workflows and intelligent product features
+- 🐍 **Python systems** — APIs, automation, AI services and backend tooling
+- ⚡ **AI bots & serverless workflows** — AWS Lambda-powered automation and AI processing
+- 🚀 **SaaS products** — multi-user applications, dashboards, payments and product infrastructure
+- ⚙️ **Backend systems** — APIs, async processing, caching, real-time systems and integrations
+- ⚛️ **Full-stack applications** — React, Next.js, Node.js and TypeScript
+- 📈 **Performance & scalability** — production optimization, high-volume processing and system design
 
 ---
 
-<div align="center">
+## 💼 Experience
 
-*Always learning. Always building. Always contributing.*
+### Software Engineer III — Forrester Research
+**May 2026 – Present**
 
-</div>
+Working across modern product engineering with a growing focus on **AI engineering and intelligent automation**.
+
+- Building production applications with **React, Next.js and TypeScript**
+- Working with **Python and AI/LLM technologies**
+- Exploring and building **AI bots / intelligent automation workflows**
+- Working with **AWS Lambda and serverless architectures**
+- Integrating APIs and building resilient application workflows
+- Working with **React Query, PostgreSQL, Turso, Drizzle and modern cloud tooling**
+- Focused on scalable architecture, developer productivity and production-quality systems
+
+### Software Developer — Hestabit Technologies
+**Jul 2025 – May 2026**
+
+- Worked on modern web applications and product engineering initiatives
+- Built interfaces and integrations using JavaScript / TypeScript technologies
+- Contributed to production application development and engineering workflows
+
+### Software Developer — SellersCommerce
+**Mar 2023 – Jul 2025**
+
+- Built high-throughput systems processing **100k+ records per run**
+- Developed REST APIs, billing workflows and Shopify integrations
+- Worked on microfrontend architecture across multiple teams
+- Improved application performance through SSR, caching and system optimization
+- Built production workflows around scalable e-commerce infrastructure
+
+### Software Developer — Kylo Apps
+**Jan 2022 – Mar 2023**
+
+- Built full-stack MERN applications, dashboards and admin panels
+- Developed reusable UI systems and frontend architecture
+- Improved performance using lazy loading and application optimization
+
+---
+
+## 🧩 Featured Projects
+
+### 🔥 ArtGenio — AI Platform
+[artgenio.com](https://artgenio.com)
+
+AI-powered platform combining an **AI prompt marketplace, Creator Hub and multiple AI tools**.
+
+- AI-powered creator workflows
+- Subscription + one-time payments
+- Razorpay + PayPal
+- Admin dashboard and analytics
+- SEO-focused content architecture
+- **Next.js · MongoDB · Gemini API · AI workflows**
+
+### 🚀 EasyFolio — Portfolio SaaS
+[Live Demo](https://easyfolio.wuwb.in/vaibhav_khushalani)
+
+- Multi-user portfolio builder
+- Admin / sub-admin roles
+- Multiple portfolio themes
+- PDF CV parsing
+- Cloudinary uploads
+- **Next.js · Turso/libSQL · Drizzle ORM · NextAuth**
+
+### ⚡ Real-Time Multiplayer Tic Tac Toe
+[GitHub Repository](https://github.com/VaibhavKhushalani/tic-tac-toe)
+
+- WebSocket-based multiplayer architecture
+- Room-based synchronization
+- Server-authoritative game state
+- **Node.js · Socket.IO**
+
+### 🌐 WUWB — Goal Tracking Platform
+[wuwb.in](https://wuwb.in)
+
+- Full-stack goal tracking platform
+- User interaction and dynamic application workflows
+- **React · Node.js · Express · MongoDB**
+
+---
+
+## 🛠️ Engineering Stack
+
+### 🤖 AI / Machine Learning
+`Python` `LLMs` `AI Agents` `AI Bots` `Gemini API` `LangChain` `FAISS` `LLM APIs` `AI Automation`
+
+### ⚛️ Frontend
+`React` `Next.js` `TypeScript` `JavaScript` `Redux` `React Query` `Tailwind CSS` `Material UI`
+
+### ⚙️ Backend
+`Node.js` `Express` `FastAPI` `REST APIs` `GraphQL` `Socket.IO`
+
+### 🗄️ Databases
+`PostgreSQL` `MongoDB` `Redis` `Turso / libSQL` `Drizzle ORM`
+
+### ☁️ Cloud / DevOps
+`AWS` `AWS Lambda` `Docker` `Nginx` `GitHub Actions` `Vercel`
+
+### 🧠 Architecture
+`System Design` `Microfrontends` `API Architecture` `Real-time Systems` `Async Workflows` `Caching` `Performance Optimization`
+
+---
+
+## ✍️ Technical Writing
+
+I write about **backend engineering, AI products, performance and real-world engineering challenges**.
+
+- Real-time systems with Socket.IO
+- Node.js performance optimization
+- AI product architecture
+- LLM-powered applications
+- Subscription and payment systems
+- Production debugging and optimization
+
+[Read my articles on Medium →](https://medium.com/@vaibhavkhushalani)
+
+---
+
+## 📊 GitHub Activity
+
+<p align="center">
+  <img src="https://gh-readme-profile.vercel.app/api?username=VaibhavKhushalani&hide=forks,prs_merged,issues,contributed" alt="GitHub profile statistics">
+</p>
+
+<h2 align="center">Contribution Activity</h2>
+
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/VaibhavKhushalani/github-snake/output/github-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/VaibhavKhushalani/github-snake/output/github-snake.svg"
+    />
+    <img
+      alt="GitHub Contribution Snake"
+      src="https://raw.githubusercontent.com/VaibhavKhushalani/github-snake/output/github-snake.svg"
+    />
+  </picture>
+</p>
+
+---
+
+## 📫 Connect With Me
+
+<p>
+  💼 <a href="https://www.linkedin.com/in/vaibhav-khushalani-760217136/">LinkedIn</a><br>
+  🌐 <a href="https://easyfolio.wuwb.in/vaibhav_khushalani">Portfolio</a><br>
+  📝 <a href="https://medium.com/@vaibhavkhushalani">Medium</a><br>
+  📧 <a href="mailto:vaibhavkhushlani04@gmail.com">Email</a>
+</p>
+
+> **Build things. Automate the boring parts. Scale what matters.**
