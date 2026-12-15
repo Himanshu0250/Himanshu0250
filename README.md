@@ -5,7 +5,7 @@
 ## 📌 About Me
 - 💡 <em>✏️ A sentence about you and what you do.</em>
 
-## 📊 GitHub Stats & Trophies
+## 📊 GitHub Stats
 <p align="center">
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=himanshu0250"><img src="https://www.gitskins.com/api/section/stats?username=himanshu0250&theme=github-dark&mode=dark" alt="himanshu0250's GitHub Stats" width="49%" /></a>
   <img src="https://streak-stats.demolab.com/?user=himanshu0250&theme=nightowl&hide_border=true&cache_seconds=86400" alt="himanshu0250's GitHub Streak" width="49%" />
