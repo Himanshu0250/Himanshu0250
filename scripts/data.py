@@ -78,12 +78,68 @@ def _calendar_scrape(user):
 
 
 def fetch_calendar(user, token=None):
-    if token:
-        try:
+    try:
+        return _calendar_scrape(user)
+    except Exception as err:
+        print(f"Public calendar failed ({err}); trying GraphQL")
+        if token:
             return _calendar_graphql(user, token)
-        except Exception as err:  # fall through to the public page
-            print(f"GraphQL failed ({err}); falling back to public calendar")
-    return _calendar_scrape(user)
+        raise
+
+
+
+def fetch_yearly_stats(user, token, today):
+    """Fetch year-to-date contribution totals by type using GitHub GraphQL."""
+    if not token:
+        print("Yearly contribution stats unavailable: no GitHub token")
+        return None
+
+    query = """query($u:String!,$from:DateTime!,$to:DateTime!){
+      user(login:$u){contributionsCollection(from:$from,to:$to){
+        totalCommitContributions
+        totalIssueContributions
+        totalPullRequestContributions
+        totalPullRequestReviewContributions
+      }}
+    }"""
+    variables = {
+        "u": user,
+        "from": f"{today.year}-01-01T00:00:00Z",
+        "to": f"{today.isoformat()}T23:59:59Z",
+    }
+    try:
+        raw = json.loads(_request(
+            f"{API}/graphql", token,
+            {"query": query, "variables": variables}
+        ))
+        if raw.get("errors"):
+            raise RuntimeError(raw["errors"])
+        collection = raw["data"]["user"]["contributionsCollection"]
+        return {
+            "commits": collection["totalCommitContributions"],
+            "issues": collection["totalIssueContributions"],
+            "pull_requests": collection["totalPullRequestContributions"],
+            "reviews": collection["totalPullRequestReviewContributions"],
+        }
+    except Exception as err:
+        print(f"Yearly contribution stats fetch failed: {err}")
+        return None
+
+
+
+def fetch_owned_repo_count(user, token=None):
+    """Count repositories owned by the authenticated user."""
+    if not token:
+        return None
+    try:
+        raw = json.loads(_request(
+            f"{API}/user/repos?affiliation=owner&per_page=100",
+            token
+        ))
+        return len(raw)
+    except Exception as err:
+        print(f"Owned repository count fetch failed: {err}")
+        return None
 
 
 def fetch_repos(user, names, token=None):

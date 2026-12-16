@@ -16,7 +16,7 @@ from cards import build_section  # noqa: E402
 from city import TIE, build_city  # noqa: E402
 from extras import build_crawl, build_footer, build_saber  # noqa: E402
 from data import (fetch_activity, fetch_calendar, fetch_languages, fetch_pinned, fetch_repos,  # noqa: E402
-                  fetch_top_repos, fetch_user, token_from_env)
+                  fetch_top_repos, fetch_user, fetch_yearly_stats, fetch_owned_repo_count, token_from_env)
 from intel import build_activity, build_languages, build_no_signal  # noqa: E402
 import os  # noqa: E402
 from hero import build_hero  # noqa: E402
@@ -87,6 +87,8 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
 
     total, days = fetch_calendar(user, token)
+    yearly_stats = fetch_yearly_stats(user, token, today)
+    owned_repo_count = fetch_owned_repo_count(user, token)
     if not days:
         sys.exit("No contribution days returned; refusing to write an empty city")
     repos = (fetch_pinned(user, token) or fetch_repos(user, cfg.get("fallback_repos", []), token)
@@ -97,7 +99,7 @@ def main():
     files = {
         "hero.svg": build_hero(cfg["name"], cfg["role"], cfg["tagline"], seed),
         "city.svg": build_city(user, total, days, args.sprites, seed, today),
-        "stats.svg": build_stats(user, total, days, seed),
+        "stats.svg": build_stats(user, total, days, seed, yearly_stats, today, owned_repo_count),
         "crawl.svg": build_crawl([tuple(l) for l in cfg["crawl"]]),
         "saber-blue.svg": build_saber("blue"),
         "saber-red.svg": build_saber("red", flip=True),

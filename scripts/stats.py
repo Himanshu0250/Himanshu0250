@@ -6,7 +6,7 @@ from datetime import date
 from scene import paint_space, to_data_uri
 from theme import DISPLAY, INK, MUTED, SANS, esc, svg_doc
 
-W, H = 1200, 340
+W, H = 1200, 380
 CYAN = "#6fd6ff"
 GREEN = "#3ddc84"
 FONTS = (("Inter", 400), ("Inter", 600), ("Orbitron", 700))
@@ -47,29 +47,61 @@ def _brackets(x, y, w, h, n=16):
     return f'<path d="{p}" fill="none" stroke="{CYAN}" stroke-opacity=".75" stroke-width="1.6"/>'
 
 
-def _tiles(total, days):
-    active = sum(d.count > 0 for d in days)
-    busiest = max(days, key=lambda d: d.count)
+def _tiles(total, days, yearly_stats, today, owned_repo_count=None):
     current, longest = streaks(days)
-    tiles = [("CONTRIBUTIONS", compact(total), "transmissions in 12 months"),
-             ("ACTIVE DAYS", str(active), f"of {len(days)} days on duty"),
-             ("BUSIEST DAY", str(busiest.count), f"{date.fromisoformat(busiest.date):%d %b %Y}"),
-             ("CURRENT STREAK", str(current), "days unbroken"),
-             ("LONGEST STREAK", str(longest), "days, personal record")]
-    out, x0, tw = [], 40, 224
+    today_count = next((d.count for d in days if d.date == today.isoformat()), 0)
+
+    types = yearly_stats or {}
+    labels = {
+        "commits": "COMMITS",
+        "pull_requests": "PULL REQUESTS",
+        "issues": "ISSUES",
+        "reviews": "REVIEWS",
+    }
+    available = [(key, types.get(key, 0)) for key in labels]
+    top_type = max(available, key=lambda item: item[1])[0] if yearly_stats else None
+    top_label = labels[top_type] if top_type and types[top_type] else "NO DATA"
+
+    tiles = [
+        ("YEARLY COMMITS", compact(types.get("commits", 0)) if yearly_stats else "N/A",
+         f"in {today.year}"),
+        ("TODAY'S CONTRIBUTIONS", str(today_count), "contributions today"),
+        ("CURRENT STREAK", str(current), "days unbroken"),
+        ("BEST STREAK", str(longest), "days, personal record"),
+        ("TOP CONTRIBUTION TYPE", top_label, "year to date"),
+        ("OWNED REPOSITORIES", str(owned_repo_count) if owned_repo_count is not None else "N/A", "repositories owned"),
+    ]
+
+    out, x0, tw = [], 35, 188
     for i, (label, value, sub) in enumerate(tiles):
         x = x0 + i * tw
         if i:
             out.append(f'<rect x="{x}" y="84" width="1" height="104" fill="#fff" opacity=".1"/>')
-        tx = x + (22 if i else 4)
+        tx = x + (12 if i else 4)
+        value_size = 22 if i in (4, 5) else 34
         out.append(f'<g class="count" style="animation-delay:{.1+i*.12:.2f}s">'
                    f'<text x="{tx}" y="100" font-family="{SANS}" font-size="11" font-weight="600" '
                    f'letter-spacing="2" fill="{MUTED}">{esc(label)}</text>'
-                   f'<text x="{tx-2}" y="152" font-family="{DISPLAY}" font-size="40" font-weight="700" '
+                   f'<text x="{tx-2}" y="152" font-family="{DISPLAY}" font-size="{value_size}" font-weight="700" '
                    f'fill="{INK}">{esc(value)}</text>'
                    f'<text x="{tx}" y="180" font-family="{SANS}" font-size="13" fill="{CYAN}">{esc(sub)}</text></g>')
-    return "".join(out)
 
+    breakdown = []
+    for key, label in labels.items():
+        value = str(types.get(key, 0)) if yearly_stats else "N/A"
+        breakdown.append(
+            f'<text font-family="{SANS}" font-size="12" fill="{MUTED}">'
+            f'{esc(label)} <tspan fill="{CYAN}" font-weight="600">{esc(value)}</tspan></text>'
+        )
+    out.append(
+        '<g transform="translate(40 211)">'
+        + '<text x="0" y="0" font-family="' + SANS + '" font-size="10" '
+        + 'font-weight="600" letter-spacing="2" fill="' + MUTED + '">YEARLY CONTRIBUTION BREAKDOWN</text>'
+        + ''.join(f'<g transform="translate({i * 280} 25)">{item}</g>'
+                  for i, item in enumerate(breakdown))
+        + '</g>'
+    )
+    return "".join(out)
 
 def _weekly(days):
     weeks = defaultdict(int)
@@ -77,11 +109,11 @@ def _weekly(days):
         weeks[d.week] += d.count
     n = max(weeks) + 1
     peak = max(weeks.values()) or 1
-    x0, x1, base, top = 40, 1160, 306, 236
+    x0, x1, base, top = 40, 1160, 356, 282
     bw = (x1 - x0) / n
-    out = [f'<text x="{x0}" y="222" font-family="{SANS}" font-size="11" font-weight="600" letter-spacing="2" '
+    out = [f'<text x="{x0}" y="263" font-family="{SANS}" font-size="11" font-weight="600" letter-spacing="2" '
            f'fill="{MUTED}">HYPERSPACE ACTIVITY · WEEKLY</text>',
-           f'<text x="{x1}" y="222" text-anchor="end" font-family="{SANS}" font-size="11" font-weight="600" '
+           f'<text x="{x1}" y="263" text-anchor="end" font-family="{SANS}" font-size="11" font-weight="600" '
            f'letter-spacing="2" fill="{MUTED}">PEAK {peak:,} / WEEK</text>',
            f'<rect x="{x0}" y="{base}" width="{x1-x0}" height="1" fill="{CYAN}" opacity=".35"/>']
     for w in range(n):
@@ -92,7 +124,8 @@ def _weekly(days):
     return "".join(out)
 
 
-def build_stats(user, total, days, seed):
+def build_stats(user, total, days, seed, yearly_stats=None, today=None, owned_repo_count=None):
+    today = today or date.today()
     bg = to_data_uri(paint_space(W, H, "stats", nebulae=[(980, 80, 200, 60, (40, 90, 150), .3),
                                                          (200, 300, 200, 60, (120, 40, 90), .22)], stars=380),
                      "JPEG", 80)
@@ -110,6 +143,6 @@ def build_stats(user, total, days, seed):
             f'<rect x="40" y="66" width="{W-80}" height="1" fill="#fff" opacity=".12"/>')
     body = (f'<image href="{bg}" width="{W}" height="{H}" preserveAspectRatio="xMidYMid slice"/>'
             f'<rect width="{W}" height="{H}" fill="#03060d" opacity=".45"/><rect width="{W}" height="{H}" fill="url(#lines)"/>'
-            + _brackets(14, 14, W - 28, H - 28) + head + _tiles(total, days) + _weekly(days)
+            + _brackets(14, 14, W - 28, H - 28) + head + _tiles(total, days, yearly_stats, today, owned_repo_count) + _weekly(days)
             + f'<rect class="scan" x="0" y="14" width="80" height="{H-28}" fill="url(#scanfill)"/>')
     return svg_doc(W, H, body, CSS, defs, f"{user}: contribution stats", FONTS)
