@@ -110,7 +110,7 @@ def _icon(slug, x, y, size, color="#e9edf6"):
 
 def build_toolkit(groups, art):
     bg = _slice(art, (0, 0, W, TOOLKIT_H), .95)
-    x0, label_w, cell_w, row_h, top = 548, 104, 74, 45, 104
+    x0, label_w, cell_w, row_h, top = 548, 205, 60, 45, 104
     rows = []
     for r, (label, items) in enumerate(groups.items()):
         y = top + r * row_h
