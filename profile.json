@@ -27,6 +27,7 @@
       ["Docker", "docker"],
       ["Google Cloud", "googlecloud"],
       ["MySQL", "mysql"],
+      ["Appwrite", "appwrite"],
       ["Vercel", "vercel"]
     ],
     "ML & Data": [
