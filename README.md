@@ -1,29 +1,29 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Himanshu0250/Himanshu0250/66c3975a73410a4a374f2f0720bf0b36babbb5c2/hero.svg" width="100%" alt="Himanshu0250: hyperspace banner" />
+<img src="https://raw.githubusercontent.com/Himanshu0250/Himanshu0250/1675798f6cce773b9978e419d9c9e33cdafb29bf/hero.svg" width="100%" alt="Himanshu0250: hyperspace banner" />
 
-<img src="https://raw.githubusercontent.com/Himanshu0250/Himanshu0250/66c3975a73410a4a374f2f0720bf0b36babbb5c2/saber-blue.svg" width="100%" alt="Blue saber divider" />
+<img src="https://raw.githubusercontent.com/Himanshu0250/Himanshu0250/1675798f6cce773b9978e419d9c9e33cdafb29bf/saber-blue.svg" width="100%" alt="Blue saber divider" />
 
-<img src="https://raw.githubusercontent.com/Himanshu0250/Himanshu0250/66c3975a73410a4a374f2f0720bf0b36babbb5c2/crawl.svg" width="100%" alt="Opening crawl: about me" />
+<img src="https://raw.githubusercontent.com/Himanshu0250/Himanshu0250/1675798f6cce773b9978e419d9c9e33cdafb29bf/crawl.svg" width="100%" alt="Opening crawl: about me" />
 
-<a href="https://github.com/Himanshu0250?tab=repositories"><img src="https://raw.githubusercontent.com/Himanshu0250/Himanshu0250/66c3975a73410a4a374f2f0720bf0b36babbb5c2/city.svg" width="100%" alt="Contribution city: one tower rises for every day I contributed this year" /></a>
+<a href="https://github.com/Himanshu0250?tab=repositories"><img src="https://raw.githubusercontent.com/Himanshu0250/Himanshu0250/1675798f6cce773b9978e419d9c9e33cdafb29bf/city.svg" width="100%" alt="Contribution city: one tower rises for every day I contributed this year" /></a>
 
-<img src="https://raw.githubusercontent.com/Himanshu0250/Himanshu0250/66c3975a73410a4a374f2f0720bf0b36babbb5c2/stats.svg" width="100%" alt="Contribution stats" />
+<img src="https://raw.githubusercontent.com/Himanshu0250/Himanshu0250/1675798f6cce773b9978e419d9c9e33cdafb29bf/stats.svg" width="100%" alt="Contribution stats" />
 
-<img src="https://raw.githubusercontent.com/Himanshu0250/Himanshu0250/66c3975a73410a4a374f2f0720bf0b36babbb5c2/languages.svg" width="49%" alt="Languages across my public repositories" />
-<img src="https://raw.githubusercontent.com/Himanshu0250/Himanshu0250/66c3975a73410a4a374f2f0720bf0b36babbb5c2/activity.svg" width="49%" alt="My latest public GitHub activity" />
+<img src="https://raw.githubusercontent.com/Himanshu0250/Himanshu0250/1675798f6cce773b9978e419d9c9e33cdafb29bf/languages.svg" width="49%" alt="Languages across my public repositories" />
+<img src="https://raw.githubusercontent.com/Himanshu0250/Himanshu0250/1675798f6cce773b9978e419d9c9e33cdafb29bf/activity.svg" width="49%" alt="My latest public GitHub activity" />
 
-<img src="https://raw.githubusercontent.com/Himanshu0250/Himanshu0250/66c3975a73410a4a374f2f0720bf0b36babbb5c2/saber-red.svg" width="100%" alt="Red saber divider" />
+<img src="https://raw.githubusercontent.com/Himanshu0250/Himanshu0250/1675798f6cce773b9978e419d9c9e33cdafb29bf/saber-red.svg" width="100%" alt="Red saber divider" />
 
-<img src="https://raw.githubusercontent.com/Himanshu0250/Himanshu0250/66c3975a73410a4a374f2f0720bf0b36babbb5c2/skills.svg" width="100%" alt="My stack" />
+<img src="https://raw.githubusercontent.com/Himanshu0250/Himanshu0250/1675798f6cce773b9978e419d9c9e33cdafb29bf/skills.svg" width="100%" alt="My stack" />
 
 <!-- PINNED:START -->
-<a href="https://github.com/Himanshu0250/MemoryMate"><img src="https://raw.githubusercontent.com/Himanshu0250/Himanshu0250/66c3975a73410a4a374f2f0720bf0b36babbb5c2/repo-MemoryMate.svg" width="49%" alt="MemoryMate: MemoryMate is an AI-powered personal memory assistant built with open-source AI, helping users store, retrieve, and understand meaningful memories, people, events, and preferences." /></a>
-<a href="https://github.com/Himanshu0250/Complete-React"><img src="https://raw.githubusercontent.com/Himanshu0250/Himanshu0250/66c3975a73410a4a374f2f0720bf0b36babbb5c2/repo-Complete-React.svg" width="49%" alt="Complete-React: Modern React web application built with reusable components, responsive UI, routing, and interactive frontend features." /></a>
+<a href="https://github.com/Himanshu0250/MemoryMate"><img src="https://raw.githubusercontent.com/Himanshu0250/Himanshu0250/1675798f6cce773b9978e419d9c9e33cdafb29bf/repo-MemoryMate.svg" width="49%" alt="MemoryMate: MemoryMate is an AI-powered personal memory assistant built with open-source AI, helping users store, retrieve, and understand meaningful memories, people, events, and preferences." /></a>
+<a href="https://github.com/Himanshu0250/Complete-React"><img src="https://raw.githubusercontent.com/Himanshu0250/Himanshu0250/1675798f6cce773b9978e419d9c9e33cdafb29bf/repo-Complete-React.svg" width="49%" alt="Complete-React: Modern React web application built with reusable components, responsive UI, routing, and interactive frontend features." /></a>
 <!-- PINNED:END -->
 
-<img src="https://raw.githubusercontent.com/Himanshu0250/Himanshu0250/66c3975a73410a4a374f2f0720bf0b36babbb5c2/saber-green.svg" width="100%" alt="Green saber divider" />
+<img src="https://raw.githubusercontent.com/Himanshu0250/Himanshu0250/1675798f6cce773b9978e419d9c9e33cdafb29bf/saber-green.svg" width="100%" alt="Green saber divider" />
 
-<img src="https://raw.githubusercontent.com/Himanshu0250/Himanshu0250/66c3975a73410a4a374f2f0720bf0b36babbb5c2/footer.svg" width="100%" alt="Footer" />
+<img src="https://raw.githubusercontent.com/Himanshu0250/Himanshu0250/1675798f6cce773b9978e419d9c9e33cdafb29bf/footer.svg" width="100%" alt="Footer" />
 
 </div>
