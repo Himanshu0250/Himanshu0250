@@ -1,6 +1,9 @@
+```html
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/Himanshu0250/Himanshu0250/c47323d6430a0f2b0b61f2a1c0137c014655b1af/hero.svg" width="100%" alt="Himanshu0250: hyperspace banner" />
+
+<img src="https://komarev.com/ghpvc/?username=Himanshu0250&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 
 <img src="https://raw.githubusercontent.com/Himanshu0250/Himanshu0250/c47323d6430a0f2b0b61f2a1c0137c014655b1af/saber-blue.svg" width="100%" alt="Blue saber divider" />
 
@@ -27,3 +30,4 @@
 <img src="https://raw.githubusercontent.com/Himanshu0250/Himanshu0250/c47323d6430a0f2b0b61f2a1c0137c014655b1af/footer.svg" width="100%" alt="Footer" />
 
 </div>
+```
