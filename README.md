@@ -1,4 +1,4 @@
-```ht
+```
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/Himanshu0250/Himanshu0250/b19eb07e49442b20cf1473fa803f73f75c5e29f7/hero.svg" width="100%" alt="Himanshu0250: hyperspace banner" />
