@@ -28,6 +28,7 @@
 <img src="https://raw.githubusercontent.com/Himanshu0250/Himanshu0250/b19eb07e49442b20cf1473fa803f73f75c5e29f7/saber-green.svg" width="100%" alt="Green saber divider" />
 
 <img src="https://raw.githubusercontent.com/Himanshu0250/Himanshu0250/b19eb07e49442b20cf1473fa803f73f75c5e29f7/footer.svg" width="100%" alt="Footer" />
+<img src="https://komarev.com/ghpvc/?username=Himanshu0250&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 
 </div>
 
