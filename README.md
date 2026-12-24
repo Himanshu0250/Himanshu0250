@@ -3,7 +3,7 @@
 
 <img src="https://raw.githubusercontent.com/Himanshu0250/Himanshu0250/b19eb07e49442b20cf1473fa803f73f75c5e29f7/hero.svg" width="100%" alt="Himanshu0250: hyperspace banner" />
 
-<img src="https://komarev.com/ghpvc/?username=Himanshu0250&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+
 
 <img src="https://raw.githubusercontent.com/Himanshu0250/Himanshu0250/b19eb07e49442b20cf1473fa803f73f75c5e29f7/saber-blue.svg" width="100%" alt="Blue saber divider" />
 
