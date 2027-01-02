@@ -16,7 +16,8 @@
       ["JavaScript", "javascript"],
       ["Python", "python"],
       ["TypeScript", "typescript"],
-      ["Ruby", "ruby"]
+      ["Ruby", "ruby"],
+      ["Go", "go"]
     ],
     "Frameworks & Libraries": [
       ["React", "react"],
