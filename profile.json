@@ -6,7 +6,8 @@
   "tagline": "Building software, contributing to open source, exploring AI 🚀.",
   "fallback_repos": [
     "MemoryMate",
-    "Complete-React"
+    "Complete-React",
+    "golang"
   ],
   "skills": {
     "Languages": [
